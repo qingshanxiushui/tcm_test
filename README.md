@@ -29,7 +29,7 @@ tcm/
 │  │  ├─ types/             后端 DTO 的类型镜像
 │  │  ├─ utils/             condition / format / highlight / shape
 │  │  └─ views/             总览 / 查询 / 新增修改 / 对比 / 维护
-│  ├─ tests/                Vitest，80 项
+│  ├─ tests/                Vitest，86 项
 │  └─ vite.config.ts
 ├─ data/                    知识库数据（JSON 为唯一事实来源）
 ├─ docs/                    需求说明文档、架构设计文档、代码审查建议
@@ -123,3 +123,13 @@ npm run build
 仓库统一按 **LF** 存储与检出（见 `.gitattributes`）。这一点对数据文件尤其重要：
 后端按文件内容计算 `source_hash` 判定索引是否过期，若被 Windows 的 `core.autocrlf`
 改写成 CRLF，索引会始终被判为「过期」。
+
+## 索引不会自动构建
+
+`app/main.py` 没有 `lifespan` / `on_event` 钩子。全新 clone 后（索引不入库）必须手动执行：
+
+```bash
+curl -X POST "http://127.0.0.1:8000/api/maintenance/reindex?force=true"
+```
+
+否则查询会走线性回退（`ALLOW_LINEAR_FALLBACK`），结果正确但速度明显下降。
