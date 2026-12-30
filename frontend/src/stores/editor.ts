@@ -7,7 +7,7 @@
  */
 
 import { defineStore } from 'pinia'
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
 
 import { createRecord, patchRecord, replaceRecord, validateRecord } from '@/api/records'
 import { describeError } from '@/api/http'
@@ -154,7 +154,6 @@ export const useEditorStore = defineStore('editor', () => {
 
   const willMove = computed(() => newCategory.value !== null)
 
-  /** 提交前的整体提示：定位字段变化但未给出新键时后端会报 `E_MISSING_FIELD`。 */
   const submitBlockedReason = computed<string | null>(() => {
     if (mode.value !== 'edit') return null
     const changed = sourceKeyField.value !== destinationKeyField.value
@@ -169,6 +168,15 @@ export const useEditorStore = defineStore('editor', () => {
     }
     return null
   })
+
+  // 表单内容一旦变化，上一次提交/校验的失败提示就已失效，必须清掉，
+  // 否则用户改完键或分类后仍会看到旧的 E_DUP_KEY / E_USAGE 残留。
+  watch(
+    () => JSON.stringify([draft.value, category.value, newKey.value, newCategory.value]),
+    () => {
+      error.value = null
+    },
+  )
 
   const errors = computed(() =>
     [
@@ -258,6 +266,11 @@ export const useEditorStore = defineStore('editor', () => {
    */
   async function runValidate(): Promise<RecordMutationResponse | null> {
     if (!target.value) return null
+    // 清掉上一次的结论，避免本轮失败时仍显示陈旧的「校验通过」
+    validation.value = null
+    updateResult.value = null
+    createResult.value = null
+    error.value = null
     if (mode.value === 'edit') {
       if (Object.keys(patchDraft.value).length === 0 && !willMove.value) {
         error.value = '尚未修改任何字段，无需校验'
@@ -304,6 +317,7 @@ export const useEditorStore = defineStore('editor', () => {
     if (!target.value) return null
     loading.value = true
     error.value = null
+    createResult.value = null
     try {
       createResult.value = await createRecord(target.value, {
         record: draft.value,
@@ -324,6 +338,7 @@ export const useEditorStore = defineStore('editor', () => {
     if (!target.value || !originalKey.value) return null
     loading.value = true
     error.value = null
+    updateResult.value = null
     try {
       // PUT 整体替换：patch 必须含全部必填字段，此时回传整份 draft。
       // PATCH 局部更新：只回传改动的非定位字段（定位字段由 new_key 表达）。

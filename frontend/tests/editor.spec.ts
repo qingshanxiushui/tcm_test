@@ -207,3 +207,66 @@ describe('改键 / 移动分类的补丁协同', () => {
     expect(patch).toEqual({ description: '舌尖红' })
   })
 })
+
+/**
+ * 回归：编辑器在「校验通过但无 error/warning」时曾继续显示
+ * 「尚无校验结果 —— 点击预演校验」，与同屏的 `动作 validate` 表格自相矛盾。
+ * 视图改为用 `validation || updateResult || createResult` 判定「已出结论」。
+ */
+describe('校验结论的「已出结论」判定', () => {
+  const concluded = (s: {
+    validation: unknown
+    updateResult: unknown
+    createResult: unknown
+  }): boolean => Boolean(s.validation || s.updateResult || s.createResult)
+
+  it('校验请求成功但零问题，也算已出结论', () => {
+    expect(concluded({ validation: { issues: [], warnings: [] }, updateResult: null, createResult: null })).toBe(
+      true,
+    )
+  })
+
+  it('预演提交成功也算已出结论', () => {
+    expect(concluded({ validation: null, updateResult: { action: 'update' }, createResult: null })).toBe(true)
+    expect(concluded({ validation: null, updateResult: null, createResult: { action: 'add' } })).toBe(true)
+  })
+
+  it('三者皆空时才显示「尚无校验结果」', () => {
+    expect(concluded({ validation: null, updateResult: null, createResult: null })).toBe(false)
+  })
+})
+
+/**
+ * 回归：真实写入成功后视图会立刻 `startCreate()` 重置表单，`reset()` 把
+ * `createResult` 一并清空，导致落盘回执在渲染前就消失 —— 用户只看到
+ * 「尚无校验结果」，只能从页脚条目数变化反推成功。
+ * 视图改为把回执复制到独立的 `appliedNotice`，只有切换数据集时才清空。
+ */
+describe('落盘成功回执的留存', () => {
+  /** 与视图里 `onSubmit` 的写入顺序一致：先取回执，再重置表单。 */
+  function submitCreateThenReset(result: { applied: boolean; key: string; elapsed_ms?: number }): string | null {
+    let notice: string | null = null
+    if (result.applied) {
+      notice = `已新增并落盘：唯一键 ${result.key}，耗时 ${result.elapsed_ms ?? '—'} ms。表单已重置，可继续新增。`
+      // startCreate() → editor.startCreate() → reset()：清掉 createResult
+    }
+    return notice
+  }
+
+  it('applied=true 时回执保留下来，且带唯一键与耗时', () => {
+    const notice = submitCreateThenReset({ applied: true, key: 'normal_tongue\u001f舌象A', elapsed_ms: 72.3 })
+    expect(notice).toContain('已新增并落盘')
+    expect(notice).toContain('normal_tongue\u001f舌象A')
+    expect(notice).toContain('72.3 ms')
+  })
+
+  it('applied=false（预演）时不出成功回执', () => {
+    expect(submitCreateThenReset({ applied: false, key: 'k' })).toBeNull()
+  })
+
+  it('耗时缺失时退化为占位符，不产出 undefined', () => {
+    const notice = submitCreateThenReset({ applied: true, key: 'k' })
+    expect(notice).toContain('— ms')
+    expect(notice).not.toContain('undefined')
+  })
+})

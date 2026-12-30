@@ -34,6 +34,12 @@ const searching = ref(false)
 const searchError = ref<string | null>(null)
 const selectedKey = ref<string | null>(null)
 const submode = ref<'create' | 'edit'>('create')
+/**
+ * 成功回执。提交成功后表单会被重置（新增态清空、修改态按响应键重进），
+ * 若不单独留存，`createResult` 会被 `startCreate()` 一起清掉，
+ * 用户只能从页脚条目数变化猜出「已落盘」。
+ */
+const appliedNotice = ref<string | null>(null)
 
 const errorFields = computed(() => editor.errors.map((issue) => issue.field ?? '').filter(Boolean))
 
@@ -144,9 +150,11 @@ async function onValidate(): Promise<void> {
 }
 
 async function onSubmit(): Promise<void> {
+  appliedNotice.value = null
   if (submode.value === 'create') {
     const result = await editor.submitCreate()
     if (result?.applied) {
+      appliedNotice.value = `已新增并落盘：唯一键 ${result.key}（${result.target ?? dataset.currentTarget}），耗时 ${result.elapsed_ms ?? '—'} ms。表单已重置，可继续新增。`
       startCreate()
       await dataset.loadDatasets(true)
     }
@@ -154,6 +162,7 @@ async function onSubmit(): Promise<void> {
   }
   const result = await editor.submitUpdate(false)
   if (!result?.applied) return
+  appliedNotice.value = `已更新并落盘：唯一键 ${result.key}，耗时 ${result.elapsed_ms ?? '—'} ms。`
   await dataset.loadDatasets(true)
   const target = result.target ?? (dataset.currentTarget as DatasetKey)
   const fresh = await dataset.ensureSchema(target, true)
@@ -164,9 +173,11 @@ async function onSubmit(): Promise<void> {
   await search()
 }
 
+/** 切换数据集的 watch 会重新进入新增态，此时旧的成功回执已失去意义。 */
 watch(
   () => dataset.currentTarget,
   () => {
+    appliedNotice.value = null
     startCreate()
     searchResults.value = []
     selectedKey.value = null
@@ -362,6 +373,14 @@ const diffRows = computed(() =>
     </div>
 
     <el-alert v-if="editor.error" type="error" :closable="false" show-icon :title="editor.error" style="margin-bottom: 12px" />
+    <el-alert
+      v-if="appliedNotice"
+      type="success"
+      :closable="false"
+      show-icon
+      :title="appliedNotice"
+      style="margin-bottom: 12px"
+    />
 
     <el-row :gutter="12">
       <el-col :span="12">
@@ -420,6 +439,9 @@ const diffRows = computed(() =>
           <template #default="{ row }"><span class="tcm-muted">{{ row.hint ?? '—' }}</span></template>
         </el-table-column>
       </el-table>
+      <div v-else-if="editor.validation || editor.updateResult || editor.createResult" class="tcm-empty tcm-empty--ok">
+        校验通过 —— 无错误、无警告
+      </div>
       <div v-else class="tcm-empty">尚无校验结果 —— 点击「预演校验」</div>
 
       <div v-if="editor.validation || editor.updateResult || editor.createResult" class="result-block">
