@@ -1,0 +1,42 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+.venv/
+venv/
+
+# ---------- Node / 前端 ----------
+node_modules/
+dist/
+dist-ssr/
+coverage/
+.vite/
+*.tsbuildinfo
+*.local
+
+# ---------- 编辑器 / 操作系统 ----------
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 运行期产物（可由源数据重建） ----------
+# 索引：`POST /api/maintenance/reindex` 或 `python -m app.cli reindex` 可完整重建
+data/.index/
+
+# 备份快照：按 BACKUP_KEEP=5 滚动生成
+data/.backups/
+
+# 文件锁：进程运行期临时文件
+data/*.lock
+
+# 服务日志
+*.log

@@ -1,0 +1,39 @@
+# 统一按 LF 存储与检出：避免 Windows 的 core.autocrlf 把数据文件改成 CRLF，
+# 从而改变后端计算的 source_hash 与索引新鲜度判定。
+* text=auto eol=lf
+
+# ---------- 源码 ----------
+*.py    text eol=lf
+*.ts    text eol=lf
+*.vue   text eol=lf
+*.js    text eol=lf
+*.mjs   text eol=lf
+*.cjs   text eol=lf
+*.json  text eol=lf
+*.jsonl text eol=lf
+*.md    text eol=lf
+*.toml  text eol=lf
+*.css   text eol=lf
+*.html  text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+
+# Windows 脚本保留 CRLF
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# ---------- 二进制（禁止换行符转换与文本 diff） ----------
+*.xlsx  binary
+*.xls   binary
+*.sqlite3 binary
+*.sqlite  binary
+*.db    binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.woff  binary
+*.woff2 binary
+*.pdf   binary
+*.zip   binary

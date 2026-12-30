@@ -1,0 +1,48 @@
+[project]
+name = "tcmdb"
+version = "0.1.0"
+description = "中医药知识库数据管理后端：增加 / 修改 / 多条件查询 / 对比"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "pydantic>=2.7",
+    "orjson>=3.10",
+    "structlog>=24.1",
+]
+
+[project.optional-dependencies]
+fuzzy = ["rapidfuzz>=3.9"]
+dev = [
+    "pytest>=8.2",
+    "pytest-asyncio>=0.23",
+    "httpx>=0.27",
+    "ruff>=0.6",
+]
+cli = []
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["app"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+filterwarnings = ["error::DeprecationWarning"]
+markers = [
+    "pulse: 脉诊模块（本次实施范围）",
+    "tongue: 舌诊模块",
+    "pattern: 证候模块",
+    "medicine: 中药模块",
+    "formula: 方剂模块",
+    "api: 接口层测试",
+]
+
+[tool.coverage.run]
+source = ["app"]
+branch = true

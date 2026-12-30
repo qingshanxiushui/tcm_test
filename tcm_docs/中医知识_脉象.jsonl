@@ -1,0 +1,1953 @@
+{"disease": "寒实结胸证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "风袭表疏证", "knowledge": ["浮脉", "缓脉"]}
+{"disease": "风热痰毒犯头证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "风寒阻络证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "表寒肺热证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "寒邪外感证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "风燥伤肺证", "knowledge": ["细脉", "数脉"]}
+{"disease": "正邪相搏证", "knowledge": []}
+{"disease": "气滞血结证", "knowledge": ["弦脉", "沉脉", "紧脉"]}
+{"disease": "真虚假实证", "knowledge": ["浮脉", "虚脉"]}
+{"disease": "暑湿犯胃证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "表里俱实证", "knowledge": ["滑脉", "数脉", "弦脉"]}
+{"disease": "里实证", "knowledge": ["沉脉", "实脉"]}
+{"disease": "风热证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "暑湿困伤心脾证", "knowledge": ["濡脉", "数脉", "结脉", "代脉"]}
+{"disease": "邪犯脏腑证", "knowledge": []}
+{"disease": "外寒里热证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "湿热阻络证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "水湿证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "湿邪内蕴证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "湿浊证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "邪犯肺胃证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "正虚邪衰证", "knowledge": ["虚脉", "细脉", "微脉"]}
+{"disease": "风湿证", "knowledge": ["缓脉", "濡脉"]}
+{"disease": "寒湿内侵证", "knowledge": ["沉脉", "缓脉"]}
+{"disease": "风寒证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "湿火炽盛证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "湿浊上泛证", "knowledge": ["沉脉", "缓脉"]}
+{"disease": "风邪中脏证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "术后遗毒证", "knowledge": ["数脉", "涩脉"]}
+{"disease": "里热证", "knowledge": ["沉脉", "实脉"]}
+{"disease": "风热夹湿证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "邪气闭阻证", "knowledge": ["沉脉", "紧脉"]}
+{"disease": "实中夹虚证", "knowledge": ["实脉", "虚脉"]}
+{"disease": "热陷心包证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "风痰证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "寒湿蕴肤证", "knowledge": ["沉脉"]}
+{"disease": "痰闭心窍证", "knowledge": ["沉脉", "滑脉", "缓脉"]}
+{"disease": "热盛动血证", "knowledge": ["洪脉", "数脉"]}
+{"disease": "燥干清窍证", "knowledge": ["细脉"]}
+{"disease": "表里俱虚证", "knowledge": ["浮脉", "细脉", "虚脉"]}
+{"disease": "真实假虚证", "knowledge": ["沉脉", "伏脉", "迟脉", "涩脉"]}
+{"disease": "邪郁化火证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "水毒内郁证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "毒入营血证", "knowledge": ["细脉", "数脉", "促脉"]}
+{"disease": "热闭心神证", "knowledge": ["数脉"]}
+{"disease": "燥邪伤阴证", "knowledge": ["细脉", "数脉"]}
+{"disease": "邪热炽盛证", "knowledge": ["洪脉", "数脉"]}
+{"disease": "毒盛肉腐证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "气虚失充证", "knowledge": ["虚脉"]}
+{"disease": "凉燥袭表证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "食毒证", "knowledge": []}
+{"disease": "暑湿证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "表寒证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "脓毒蚀骨证", "knowledge": ["沉脉"]}
+{"disease": "气虚感冒证", "knowledge": ["浮脉", "虚脉"]}
+{"disease": "蛇毒内攻证", "knowledge": ["疾脉", "沉脉", "涩脉"]}
+{"disease": "正虚邪恋证", "knowledge": ["虚脉", "细脉"]}
+{"disease": "热在肺卫证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "湿热疫毒蕴结肺脾证", "knowledge": ["数脉"]}
+{"disease": "血寒凝滞证", "knowledge": ["沉脉", "迟脉", "涩脉"]}
+{"disease": "正虚脓毒证", "knowledge": ["虚脉", "细脉"]}
+{"disease": "瘀阻中焦证", "knowledge": ["涩脉", "弦脉"]}
+{"disease": "瘀血阻络证", "knowledge": ["涩脉"]}
+{"disease": "火毒上攻证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "痰火上扰证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "气血两虚毒滞证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "痰浊结聚证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "湿邪外感证", "knowledge": ["濡脉"]}
+{"disease": "上寒下热证", "knowledge": ["沉脉", "紧脉"]}
+{"disease": "邪在肺卫证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "毒陷心肝证", "knowledge": ["沉脉", "细脉", "数脉"]}
+{"disease": "火毒犯下证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "胆实证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "蛇咬伤风毒证", "knowledge": ["弦脉", "数脉", "沉脉", "迟脉"]}
+{"disease": "痰浊凝聚精室证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "饮停心包证", "knowledge": ["沉脉", "伏脉", "数脉", "促脉"]}
+{"disease": "湿热内蕴证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "痰浊阻胞证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "肺虚证", "knowledge": ["虚脉", "细脉", "缓脉"]}
+{"disease": "表闭水停证", "knowledge": ["浮脉"]}
+{"disease": "痰湿蕴肺证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "瘀阻脑络证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "食毒伤胃证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "血虚内热证", "knowledge": ["细脉", "数脉"]}
+{"disease": "虫毒侵袭肌肤证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "痰热蔽窍证", "knowledge": ["滑脉", "数脉", "濡脉"]}
+{"disease": "痰火闭窍证", "knowledge": ["沉脉", "滑脉", "数脉"]}
+{"disease": "痰瘀闭阻证", "knowledge": ["细脉", "涩脉", "沉脉", "滑脉"]}
+{"disease": "气滞耳窍证", "knowledge": ["弦脉"]}
+{"disease": "伤食吐血证", "knowledge": ["滑脉"]}
+{"disease": "脾气下陷证", "knowledge": ["缓脉", "弱脉"]}
+{"disease": "瘀热上蒙证", "knowledge": ["数脉", "涩脉"]}
+{"disease": "食滞胃热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "食积头痛证", "knowledge": ["滑脉", "实脉"]}
+{"disease": "血虚鼻窍失养证", "knowledge": ["细脉"]}
+{"disease": "表寒里热证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "邪陷心包证", "knowledge": ["细脉", "滑脉", "数脉", "沉脉", "伏脉"]}
+{"disease": "气滞痰凝咽喉证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "血虚风燥证", "knowledge": ["细脉"]}
+{"disease": "血瘀风燥证", "knowledge": ["涩脉"]}
+{"disease": "瘀血灌睛证", "knowledge": ["弦脉", "细脉", "涩脉"]}
+{"disease": "气虚气滞证", "knowledge": ["弦脉", "缓脉"]}
+{"disease": "痰瘀搏结证", "knowledge": ["涩脉", "弦脉"]}
+{"disease": "气机壅闭证", "knowledge": ["沉脉", "弦脉", "伏脉"]}
+{"disease": "血热壅滞胞睑证", "knowledge": ["细脉", "数脉"]}
+{"disease": "少腹热滞证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "外伤血瘀证", "knowledge": ["涩脉"]}
+{"disease": "脾虚湿热证", "knowledge": ["濡脉", "数脉", "滑脉"]}
+{"disease": "气血瘀阻证", "knowledge": ["沉脉", "涩脉"]}
+{"disease": "余热未清证", "knowledge": ["细脉", "数脉"]}
+{"disease": "伤酒鼻衄证", "knowledge": ["弦脉", "数脉", "滑脉", "实脉"]}
+{"disease": "气虚湿阻证", "knowledge": ["沉脉", "细脉", "涩脉"]}
+{"disease": "血热内盛证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "外伤损络证", "knowledge": ["涩脉"]}
+{"disease": "津液不足证", "knowledge": ["细脉", "数脉"]}
+{"disease": "邪陷厥阴证", "knowledge": ["细脉", "数脉"]}
+{"disease": "邪在营分证", "knowledge": ["细脉", "数脉"]}
+{"disease": "津亏热结证", "knowledge": ["数脉"]}
+{"disease": "血热伤阴证", "knowledge": ["细脉", "数脉"]}
+{"disease": "心阳虚脱证", "knowledge": ["微脉"]}
+{"disease": "髓虚骨寒证", "knowledge": ["细脉", "沉脉"]}
+{"disease": "肝阳挟痰上扰证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "虫湿壅络证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "血虚兼夹证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "邪壅经络证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "血燥证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "惊恐证", "knowledge": ["弦脉", "滑脉", "数脉", "促脉"]}
+{"disease": "心气虚血瘀证", "knowledge": ["弱脉", "细脉", "涩脉"]}
+{"disease": "阳虚寒痰证", "knowledge": ["沉脉", "迟脉", "弦脉", "滑脉"]}
+{"disease": "脾虚肠脱证", "knowledge": ["弱脉"]}
+{"disease": "脾脏兼证类", "knowledge": ["虚脉", "缓脉", "细脉", "弱脉"]}
+{"disease": "心经证", "knowledge": []}
+{"disease": "心营耗损证", "knowledge": ["细脉", "数脉", "结脉", "代脉"]}
+{"disease": "胆证类", "knowledge": ["弦脉"]}
+{"disease": "血热证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "风盛历节证", "knowledge": ["浮脉"]}
+{"disease": "肝虚血瘀证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "阳虚湿阻证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "脾虚气弱证", "knowledge": ["缓脉", "细脉", "虚脉"]}
+{"disease": "肺经证", "knowledge": []}
+{"disease": "邪闭经络证", "knowledge": []}
+{"disease": "肝瘀实证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "肝经火旺证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "风邪犯鼻证", "knowledge": ["浮脉"]}
+{"disease": "肺热血热证", "knowledge": ["细脉", "数脉"]}
+{"disease": "阴阳失调证", "knowledge": ["浮脉", "沉脉", "迟脉", "数脉"]}
+{"disease": "胃热炽盛证", "knowledge": ["数脉"]}
+{"disease": "小肠虚寒证", "knowledge": ["缓脉", "弱脉"]}
+{"disease": "肾阳不足证", "knowledge": ["弱脉"]}
+{"disease": "心阴阳两虚证", "knowledge": ["结脉", "代脉", "细脉", "弱脉"]}
+{"disease": "膀胱虚寒证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "肝虚兼夹证", "knowledge": ["细脉", "弦脉", "虚脉"]}
+{"disease": "脾经热毒证", "knowledge": ["数脉"]}
+{"disease": "肺热血瘀证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肺卫气虚证", "knowledge": ["虚脉"]}
+{"disease": "脾虚痰湿证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "脾气郁结证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "肾虚中寒证", "knowledge": ["沉脉", "细脉", "弱脉", "紧脉"]}
+{"disease": "肺热发疹证", "knowledge": ["数脉"]}
+{"disease": "肾气衰微证", "knowledge": ["虚脉", "细脉"]}
+{"disease": "劳伤心脾证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "肺寒证", "knowledge": ["沉脉", "迟脉", "紧脉"]}
+{"disease": "心肾气阴两虚证", "knowledge": ["沉脉", "细脉", "虚脉"]}
+{"disease": "气血亏虚证", "knowledge": ["弱脉", "细脉"]}
+{"disease": "少腹瘀热证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肾虚水泛证", "knowledge": ["缓脉", "弱脉", "迟脉"]}
+{"disease": "心肝气血两虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "心肾气虚证", "knowledge": ["沉脉", "弱脉"]}
+{"disease": "肝郁兼夹证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "阴虚失濡证", "knowledge": ["细脉", "数脉"]}
+{"disease": "脾胃火毒犯舌证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "大肠实证", "knowledge": ["实脉"]}
+{"disease": "心脾阳虚证", "knowledge": ["沉脉", "弱脉"]}
+{"disease": "肺胃湿热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "肉轮气虚证", "knowledge": ["缓脉", "弱脉"]}
+{"disease": "肺虚肠脱证", "knowledge": ["弱脉"]}
+{"disease": "肝胆实热证", "knowledge": ["实脉", "数脉"]}
+{"disease": "胃虚兼夹证", "knowledge": ["虚脉", "涩脉", "弦脉"]}
+{"disease": "肝胆火热证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "脾胃阳虚气滞证", "knowledge": ["沉脉", "迟脉", "弦脉"]}
+{"disease": "风邪犯头证", "knowledge": ["浮脉"]}
+{"disease": "风盛脾虚证", "knowledge": ["弦脉", "缓脉"]}
+{"disease": "血瘀水停证", "knowledge": ["涩脉"]}
+{"disease": "心肺两虚证", "knowledge": ["虚脉", "细脉", "结脉", "代脉", "数脉", "促脉"]}
+{"disease": "肾证类", "knowledge": ["沉脉", "细脉", "弱脉"]}
+{"disease": "脾胃虚证", "knowledge": ["虚脉", "缓脉", "弱脉"]}
+{"disease": "肺燥肠闭证", "knowledge": ["沉脉", "实脉"]}
+{"disease": "脾实证", "knowledge": ["实脉"]}
+{"disease": "脾肾不固证", "knowledge": ["沉脉", "弱脉", "缓脉"]}
+{"disease": "肺脏兼证类", "knowledge": []}
+{"disease": "血轮虚热证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肝肾不足证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "亡阴证", "knowledge": ["细脉", "疾脉", "数脉"]}
+{"disease": "邪注经络证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "手阳明大肠经证", "knowledge": []}
+{"disease": "风邪上扰证", "knowledge": ["浮脉"]}
+{"disease": "水轮气滞血瘀证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "阴寒内闭证", "knowledge": ["沉脉", "迟脉", "微脉", "细脉", "浮脉"]}
+{"disease": "少阳经气痞塞证", "knowledge": ["弦脉", "浮脉"]}
+{"disease": "太阴经证", "knowledge": ["沉脉", "缓脉", "濡脉", "细脉"]}
+{"disease": "肺脾积热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "心寒证", "knowledge": ["沉脉", "紧脉"]}
+{"disease": "太阴发黄证", "knowledge": ["沉脉", "缓脉", "濡脉", "细脉"]}
+{"disease": "肺胃兼证", "knowledge": ["浮脉", "虚脉", "细脉", "滑脉", "缓脉", "濡脉"]}
+{"disease": "阳虚内寒证", "knowledge": ["沉脉", "迟脉", "弱脉"]}
+{"disease": "阴虚夹湿证", "knowledge": ["细脉", "濡脉", "滑脉"]}
+{"disease": "湿热蒸齿证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "阳蹻脉证", "knowledge": []}
+{"disease": "里虚证", "knowledge": ["虚脉"]}
+{"disease": "少阴热化证", "knowledge": ["细脉", "数脉", "虚脉"]}
+{"disease": "余湿未尽证", "knowledge": ["数脉", "濡脉", "缓脉"]}
+{"disease": "邪闭心窍证", "knowledge": []}
+{"disease": "下焦蓄血证", "knowledge": ["沉脉", "细脉", "涩脉"]}
+{"disease": "虚热证", "knowledge": ["虚脉", "细脉", "数脉"]}
+{"disease": "经气痞塞证", "knowledge": ["涩脉"]}
+{"disease": "毒火攻唇证", "knowledge": ["数脉"]}
+{"disease": "正盛邪实证", "knowledge": ["实脉"]}
+{"disease": "上热下寒证", "knowledge": ["数脉", "迟脉"]}
+{"disease": "风邪外袭证", "knowledge": ["浮脉"]}
+{"disease": "阳虚兼夹证", "knowledge": ["虚脉", "沉脉", "迟脉"]}
+{"disease": "十二经证", "knowledge": []}
+{"disease": "外热里寒证", "knowledge": ["虚脉", "数脉"]}
+{"disease": "邪犯清窍证", "knowledge": []}
+{"disease": "少腹寒凝证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "邪入经络证", "knowledge": []}
+{"disease": "邪在气分证", "knowledge": ["洪脉", "数脉"]}
+{"disease": "热盛肉腐证", "knowledge": ["数脉"]}
+{"disease": "风盛血燥证", "knowledge": ["细脉", "弦脉"]}
+{"disease": "膀胱虚证", "knowledge": ["虚脉", "弱脉"]}
+{"disease": "内风证", "knowledge": []}
+{"disease": "风邪阻络证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "外邪侵入证", "knowledge": ["浮脉", "紧脉", "滑脉"]}
+{"disease": "风邪中经证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "肝肾兼证", "knowledge": ["弦脉", "沉脉"]}
+{"disease": "阴虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "风邪犯口证", "knowledge": ["浮脉"]}
+{"disease": "风热犯表证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "邪陷心肝证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "外邪犯胃证", "knowledge": ["沉脉", "紧脉", "滑脉", "濡脉"]}
+{"disease": "风寒袭鼻证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "余毒未清证", "knowledge": ["微脉", "数脉", "细脉"]}
+{"disease": "风重于热证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "实邪犯目证", "knowledge": ["数脉", "滑脉", "弦脉"]}
+{"disease": "邪结肠腑证", "knowledge": ["实脉", "弦脉", "紧脉"]}
+{"disease": "余邪未尽证", "knowledge": ["沉脉", "细脉", "弱脉"]}
+{"disease": "风邪犯耳证", "knowledge": ["浮脉"]}
+{"disease": "外风证", "knowledge": ["浮脉"]}
+{"disease": "风热疫毒证", "knowledge": ["洪脉", "数脉"]}
+{"disease": "风湿外袭证", "knowledge": ["浮脉", "缓脉"]}
+{"disease": "风寒感冒证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "肺胃阴虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "风邪袭表证", "knowledge": ["浮脉"]}
+{"disease": "风热犯胃证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "风湿蕴肤证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "风寒袭络证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "风痰闭神证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "表实证", "knowledge": ["浮脉", "紧脉", "实脉"]}
+{"disease": "风燥伤肤证", "knowledge": ["浮脉", "细脉"]}
+{"disease": "风湿表证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "风寒犯胃证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "寒滞肝脉证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "寒凝心脉证", "knowledge": ["沉脉", "紧脉", "结脉", "代脉"]}
+{"disease": "风湿蕴结证", "knowledge": ["濡脉", "细脉", "弦脉", "滑脉"]}
+{"disease": "正虚邪实证", "knowledge": ["虚脉", "细脉", "弱脉", "紧脉", "弦脉"]}
+{"disease": "上实下虚证", "knowledge": ["弦脉", "紧脉", "细脉", "弱脉"]}
+{"disease": "风热伤络证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "温毒下注证", "knowledge": ["滑脉", "数脉", "弦脉"]}
+{"disease": "风寒袭咽证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "肝火证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "风阳暴亢证", "knowledge": ["弦脉", "滑脉", "实脉"]}
+{"disease": "虚中夹实证", "knowledge": ["细脉", "弱脉", "实脉", "弦脉", "紧脉"]}
+{"disease": "风湿热证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "风燥证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "寒湿阻络证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "风寒湿凝滞筋骨证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "风寒上扰证", "knowledge": ["浮脉", "弦脉", "紧脉"]}
+{"disease": "风痰恋肺证", "knowledge": ["细脉", "滑脉"]}
+{"disease": "风寒犯目证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "风燥犯表证", "knowledge": ["浮脉", "细脉"]}
+{"disease": "上虚下实证", "knowledge": ["细脉", "虚脉", "实脉", "弦脉"]}
+{"disease": "风寒化热证", "knowledge": ["数脉"]}
+{"disease": "寒凝经络证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "风寒束表证", "knowledge": ["浮脉", "弦脉", "紧脉"]}
+{"disease": "暑热闭神证", "knowledge": ["沉脉", "伏脉", "实脉"]}
+{"disease": "寒凝血瘀证", "knowledge": ["沉脉", "迟脉", "涩脉"]}
+{"disease": "寒湿外侵证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "湿蒙清窍证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "肠风伤络证", "knowledge": ["弦脉"]}
+{"disease": "风热上犯证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "暑热浸淫证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "暑耗气阴证", "knowledge": ["细脉", "数脉"]}
+{"disease": "暑入心营证", "knowledge": ["细脉", "数脉", "滑脉"]}
+{"disease": "寒饮证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "湿壅鼻窍证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "暑入气分证", "knowledge": ["洪脉", "数脉"]}
+{"disease": "风热蕴肤证", "knowledge": ["数脉"]}
+{"disease": "寒湿证", "knowledge": ["沉脉", "迟脉", "濡脉", "紧脉"]}
+{"disease": "风湿入络证", "knowledge": ["濡脉", "细脉"]}
+{"disease": "湿困脾阳证", "knowledge": ["濡脉", "沉脉"]}
+{"disease": "暑热动风证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "暑入营血证", "knowledge": ["滑脉", "数脉", "细脉"]}
+{"disease": "湿困脾胃证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "湿郁三焦证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "阴暑证", "knowledge": ["濡脉", "细脉"]}
+{"disease": "湿热蕴肠证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "暑闭气机证", "knowledge": ["促脉", "沉脉", "伏脉", "数脉", "疾脉"]}
+{"disease": "湿郁化热证", "knowledge": ["濡脉", "数脉", "滑脉"]}
+{"disease": "湿热蕴肤证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "暑湿蕴结证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "寒饮停胃证", "knowledge": ["弦脉"]}
+{"disease": "湿遏热伏证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "暑湿热蕴证", "knowledge": ["濡脉", "滑脉", "数脉"]}
+{"disease": "湿热疫毒内陷证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "湿热浸淫证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "湿热兼夹证", "knowledge": ["滑脉", "濡脉", "缓脉"]}
+{"disease": "脾肺两虚证", "knowledge": ["沉脉", "缓脉", "弱脉"]}
+{"disease": "温燥袭表证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "风痰上攻证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "邪热痹阻证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "内燥证", "knowledge": ["细脉", "数脉"]}
+{"disease": "热盛伤阴证", "knowledge": ["数脉", "细脉"]}
+{"disease": "热极伤阴证", "knowledge": ["细脉", "数脉"]}
+{"disease": "湿热外感证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "虚火扰心证", "knowledge": ["细脉", "数脉"]}
+{"disease": "湿浊阻滞证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "燥热伤肺证", "knowledge": ["细脉", "涩脉", "数脉"]}
+{"disease": "寒湿入络证", "knowledge": ["沉脉", "缓脉", "迟脉"]}
+{"disease": "湿热内侵证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "热灼胸膈证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "风寒兼夹证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "风毒犯表证", "knowledge": ["浮脉", "缓脉", "数脉"]}
+{"disease": "热伤肺津证", "knowledge": ["数脉"]}
+{"disease": "风水证", "knowledge": ["浮脉"]}
+{"disease": "寒毒湿浊互结证", "knowledge": ["沉脉", "迟脉"]}
+{"disease": "温燥证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "热入营分证", "knowledge": ["细脉", "数脉"]}
+{"disease": "热结血室证", "knowledge": ["数脉"]}
+{"disease": "风阳上越证", "knowledge": ["弦脉", "实脉"]}
+{"disease": "燥邪兼夹证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "正虚毒结证", "knowledge": ["细脉", "数脉", "虚脉"]}
+{"disease": "风湿上犯证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "燥毒痹阻证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "热在气分证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "水毒上攻证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "风湿化火伤目证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "火毒传脾证", "knowledge": ["滑脉", "数脉", "弦脉"]}
+{"disease": "毒盛酿脓证", "knowledge": ["滑脉", "数脉", "紧脉"]}
+{"disease": "邪热内扰证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "正虚毒陷证", "knowledge": ["虚脉", "微脉", "细脉"]}
+{"disease": "热伤营阴证", "knowledge": ["细脉", "数脉"]}
+{"disease": "风毒在表证", "knowledge": ["浮脉", "缓脉", "数脉"]}
+{"disease": "火热证", "knowledge": ["数脉", "滑脉", "弦脉"]}
+{"disease": "水毒内闭证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "火毒流窜证", "knowledge": ["数脉"]}
+{"disease": "风湿毒聚证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "火毒传肺证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "风湿犯头证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "寒毒内闭证", "knowledge": ["沉脉", "迟脉", "散脉"]}
+{"disease": "正虚毒恋证", "knowledge": ["虚脉", "细脉", "濡脉"]}
+{"disease": "火毒传肾证", "knowledge": ["沉脉", "数脉"]}
+{"disease": "火毒攻口证", "knowledge": ["数脉"]}
+{"disease": "火毒犯耳证", "knowledge": ["数脉"]}
+{"disease": "火毒传肝证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "疫毒攻喉证", "knowledge": ["数脉"]}
+{"disease": "燥毒阻络证", "knowledge": ["沉脉", "细脉", "涩脉"]}
+{"disease": "风火内动证", "knowledge": ["弦脉", "长脉", "实脉"]}
+{"disease": "火毒入络证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "先天遗毒证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "肝胆气滞证", "knowledge": ["弦脉"]}
+{"disease": "热毒伤阴证", "knowledge": ["细脉", "弦脉", "数脉"]}
+{"disease": "疠毒壅肺证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "火毒证", "knowledge": ["数脉", "滑脉", "弦脉"]}
+{"disease": "热毒壅聚头面证", "knowledge": ["数脉"]}
+{"disease": "虫毒证", "knowledge": []}
+{"disease": "风湿热邪攻目证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "肛门热毒证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "蛇咬伤火毒证", "knowledge": ["滑脉", "数脉", "微脉", "细脉"]}
+{"disease": "痰湿凝结证", "knowledge": ["滑脉"]}
+{"disease": "食毒痹阻经络证", "knowledge": ["沉脉"]}
+{"disease": "药毒伤胃证", "knowledge": ["弦脉", "紧脉", "数脉"]}
+{"disease": "痰湿阻络证", "knowledge": ["弦脉", "滑脉", "紧脉"]}
+{"disease": "痧毒绞肠证", "knowledge": ["洪脉", "数脉", "沉脉", "伏脉", "紧脉"]}
+{"disease": "蛇咬伤风火毒证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "火毒传心证", "knowledge": ["洪脉", "数脉"]}
+{"disease": "火毒犯鼻证", "knowledge": ["数脉"]}
+{"disease": "寒滞胞宫证", "knowledge": ["沉脉", "紧脉"]}
+{"disease": "痧毒冲心证", "knowledge": ["促脉", "数脉", "沉脉", "迟脉", "结脉"]}
+{"disease": "风湿兼夹证", "knowledge": []}
+{"disease": "痰饮留腹证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "痰湿蒙闭心窍证", "knowledge": ["濡脉", "数脉", "滑脉"]}
+{"disease": "痰湿阻肺证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "胎毒证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "痰气凝结证", "knowledge": ["弦脉", "缓脉"]}
+{"disease": "寒凝肌肤证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "痰阻心窍证", "knowledge": ["滑脉", "缓脉"]}
+{"disease": "寒瘀阻络证", "knowledge": ["沉脉", "细脉", "涩脉"]}
+{"disease": "风瘀证", "knowledge": ["弦脉", "紧脉", "沉脉", "涩脉"]}
+{"disease": "痰湿瘀滞证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "痰湿兼夹证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "痰瘀阻窍证", "knowledge": ["涩脉"]}
+{"disease": "痰热上壅证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "痰火积滞证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "痰热蕴脾证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "寒痰证", "knowledge": ["沉脉", "滑脉", "弦脉"]}
+{"disease": "瘀阻心脉证", "knowledge": ["涩脉", "结脉", "代脉"]}
+{"disease": "痰毒证", "knowledge": []}
+{"disease": "寒凝血虚证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "痰浊蒙蔽清窍证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "风痰阻络证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "痰浊中阻证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "寒邪夹虚证", "knowledge": ["沉脉", "迟脉", "弱脉"]}
+{"disease": "痰浊上扰证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "寒邪证", "knowledge": ["沉脉", "紧脉"]}
+{"disease": "暴喜伤心证", "knowledge": ["数脉", "缓脉", "细脉", "虚脉"]}
+{"disease": "火毒伤阴证", "knowledge": ["细脉", "数脉"]}
+{"disease": "痰热伤阴证", "knowledge": ["细脉", "数脉"]}
+{"disease": "食毒伤胎证", "knowledge": ["浮脉", "细脉", "虚脉"]}
+{"disease": "寒湿瘀滞证", "knowledge": ["沉脉", "细脉", "涩脉"]}
+{"disease": "虫结兼夹证", "knowledge": []}
+{"disease": "瘀热证", "knowledge": ["数脉", "涩脉"]}
+{"disease": "石阻气闭证", "knowledge": ["沉脉", "紧脉", "数脉", "促脉"]}
+{"disease": "寒湿阻滞证", "knowledge": ["濡脉", "滑脉", "沉脉", "迟脉"]}
+{"disease": "寒凝气滞证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "痰湿证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "瘀积发黄证", "knowledge": ["沉脉", "细脉", "涩脉"]}
+{"disease": "虫扰胆膈证", "knowledge": ["弦脉", "紧脉", "沉脉", "伏脉", "细脉", "涩脉"]}
+{"disease": "食滞痰阻证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "水饮内停证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "瘀阻咽喉证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "瘀滞胃脘证", "knowledge": ["细脉", "涩脉", "弦脉"]}
+{"disease": "寒水上泛证", "knowledge": ["沉脉", "细脉", "弱脉"]}
+{"disease": "热毒酿脓证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "伤酒泄泻证", "knowledge": ["洪脉", "数脉", "弦脉"]}
+{"disease": "暑湿感冒证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "瘀血阻滞证", "knowledge": ["涩脉", "弦脉"]}
+{"disease": "气滞痰结咽喉证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "痰湿阻滞证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "湿郁卫表证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "气滞水停证", "knowledge": ["弦脉", "缓脉"]}
+{"disease": "外伤筋骨证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "气滞声带证", "knowledge": ["弦脉"]}
+{"disease": "劳伤筋脉证", "knowledge": []}
+{"disease": "痰热犯鼻证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "痰热瘀阻肌肤证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "暑湿交阻证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "气血凝结证", "knowledge": ["细脉", "涩脉", "沉脉", "弦脉"]}
+{"disease": "气机失调证", "knowledge": []}
+{"disease": "气虚鼻窍失充证", "knowledge": ["弱脉"]}
+{"disease": "气机郁滞证", "knowledge": ["弦脉"]}
+{"disease": "气虚邪恋证", "knowledge": ["虚脉"]}
+{"disease": "寒滞胃脘证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "中气下陷证", "knowledge": ["缓脉", "细脉"]}
+{"disease": "湿邪蕴积证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "瘀热阻滞证", "knowledge": ["细脉", "涩脉", "沉脉", "弦脉"]}
+{"disease": "痰食惊风证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "暑湿犯肺证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "湿阻肠道证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "寒湿中阻证", "knowledge": ["濡脉", "弱脉"]}
+{"disease": "气滞血郁证", "knowledge": ["沉脉", "弦脉", "细脉", "涩脉"]}
+{"disease": "痰瘀证", "knowledge": ["涩脉", "滑脉"]}
+{"disease": "气虚毒恋证", "knowledge": ["虚脉"]}
+{"disease": "惊恐惊风证", "knowledge": ["结脉", "代脉"]}
+{"disease": "痰浊阻肺证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "气虚津亏证", "knowledge": ["虚脉"]}
+{"disease": "气虚夹邪证", "knowledge": ["虚脉", "细脉", "弦脉", "紧脉"]}
+{"disease": "气不摄津证", "knowledge": ["沉脉", "细脉", "虚脉"]}
+{"disease": "湿阻气分证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "气血瘀滞肛门证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "气液耗伤证", "knowledge": ["虚脉"]}
+{"disease": "血不润肤证", "knowledge": ["细脉"]}
+{"disease": "血热内陷证", "knowledge": ["沉脉", "伏脉", "疾脉"]}
+{"disease": "血热挟湿证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "痰湿壅鼻证", "knowledge": ["缓脉", "滑脉"]}
+{"disease": "痰食互结证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "元气亏虚证", "knowledge": ["沉脉", "细脉", "虚脉"]}
+{"disease": "疫毒侵袭证", "knowledge": []}
+{"disease": "瘀阻肺络证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "阴血虚衰证", "knowledge": ["细脉", "结脉"]}
+{"disease": "血热妄行证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "气虚血瘀证", "knowledge": ["沉脉", "细脉", "涩脉"]}
+{"disease": "亡血证", "knowledge": ["芤脉"]}
+{"disease": "血虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "血虚耳窍失养证", "knowledge": ["细脉"]}
+{"disease": "气滞胸膈证", "knowledge": ["弦脉"]}
+{"disease": "阴血亏虚证", "knowledge": ["细脉", "结脉", "代脉"]}
+{"disease": "血虚阴亏证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "湿热阻痹证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "痰湿上阻证", "knowledge": ["滑脉"]}
+{"disease": "瘀血停肺证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "水气证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "暑湿弥漫三焦证", "knowledge": ["濡脉", "数脉", "滑脉"]}
+{"disease": "湿热并重证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "湿热中阻证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "湿邪证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "水热互结证", "knowledge": ["细脉", "数脉"]}
+{"disease": "疹后阴伤证", "knowledge": ["细脉", "数脉"]}
+{"disease": "寒邪直中证", "knowledge": ["沉脉", "迟脉", "弦脉", "紧脉"]}
+{"disease": "湿困中焦证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "阴虚毒盛证", "knowledge": ["细脉", "数脉"]}
+{"disease": "血不养肝证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "血败肉腐证", "knowledge": ["虚脉", "数脉"]}
+{"disease": "暑湿困脾证", "knowledge": ["濡脉", "数脉", "滑脉"]}
+{"disease": "暑入血分证", "knowledge": ["细脉", "数脉"]}
+{"disease": "鼻伤衄血证", "knowledge": ["弦脉", "紧脉", "数脉"]}
+{"disease": "气虚兼夹证", "knowledge": ["虚脉", "细脉", "紧脉", "滑脉"]}
+{"disease": "热重于湿证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "阴虚液脱证", "knowledge": ["细脉", "疾脉"]}
+{"disease": "湿热壅滞证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "血瘀络滞证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "血虚毒恋证", "knowledge": ["细脉"]}
+{"disease": "水湿内停证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "阴寒证", "knowledge": ["沉脉"]}
+{"disease": "阴阳两虚证", "knowledge": ["弱脉", "数脉"]}
+{"disease": "阴虚风毒证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "血虚失养证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "清阳不升证", "knowledge": ["缓脉", "弱脉"]}
+{"disease": "湿热蒸喉证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "阴液涸竭证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "阴盛阳虚证", "knowledge": ["沉脉", "迟脉", "微脉"]}
+{"disease": "阳气不足证", "knowledge": ["沉脉", "迟脉", "虚脉"]}
+{"disease": "阳气亏虚证", "knowledge": ["沉脉", "迟脉", "弱脉"]}
+{"disease": "精血亏虚证", "knowledge": ["虚脉", "细脉"]}
+{"disease": "湿热瘀阻证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "血枯经闭证", "knowledge": ["细脉", "涩脉", "虚脉"]}
+{"disease": "真阴亏虚证", "knowledge": ["细脉", "数脉", "虚脉"]}
+{"disease": "血虚动风证", "knowledge": ["细脉", "弦脉"]}
+{"disease": "水湿内蕴证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "阴虚余热证", "knowledge": ["细脉", "数脉"]}
+{"disease": "阴竭阳脱证", "knowledge": ["微脉"]}
+{"disease": "阳虚邪恋证", "knowledge": ["沉脉", "虚脉"]}
+{"disease": "戴阳证", "knowledge": ["浮脉", "虚脉", "微脉"]}
+{"disease": "髓亏证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "津亏兼夹证", "knowledge": ["细脉", "数脉"]}
+{"disease": "阴损及阳证", "knowledge": ["虚脉", "细脉"]}
+{"disease": "心气不足证", "knowledge": ["虚脉"]}
+{"disease": "热扰心神证", "knowledge": ["数脉"]}
+{"disease": "阴虚火炎证", "knowledge": ["细脉", "数脉"]}
+{"disease": "阴虚湿热证", "knowledge": ["细脉", "滑脉", "数脉"]}
+{"disease": "气随液脱证", "knowledge": ["微脉"]}
+{"disease": "湿热化燥证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "心阳不足证", "knowledge": ["弱脉", "结脉"]}
+{"disease": "虚阳外越证", "knowledge": ["微脉"]}
+{"disease": "心热血瘀证", "knowledge": ["疾脉", "促脉", "细脉", "数脉", "结脉", "代脉"]}
+{"disease": "湿温化燥证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "湿热证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "心虚惊悸证", "knowledge": ["虚脉", "细脉", "弱脉", "结脉"]}
+{"disease": "髓枯筋痿证", "knowledge": ["细脉", "数脉"]}
+{"disease": "湿热蕴胞证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "湿热动血证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "阳虚证", "knowledge": ["沉脉", "迟脉", "弱脉"]}
+{"disease": "小肠实热证", "knowledge": ["数脉"]}
+{"disease": "阳虚血瘀证", "knowledge": ["沉脉", "迟脉", "涩脉"]}
+{"disease": "湿热蕴蒸证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "心营亏虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "水气凌心犯肺证", "knowledge": ["细脉", "促脉", "结脉", "代脉"]}
+{"disease": "液亏证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "湿浊中阻证", "knowledge": ["缓脉", "弦脉"]}
+{"disease": "肝阳上亢证", "knowledge": ["弦脉"]}
+{"disease": "心血不足证", "knowledge": ["细脉"]}
+{"disease": "痰浊壅阻鼻窍证", "knowledge": ["滑脉"]}
+{"disease": "湿热困脾证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "肝阴虚阳亢证", "knowledge": ["弦脉", "细脉", "数脉"]}
+{"disease": "湿热发黄证", "knowledge": ["濡脉", "数脉", "弦脉"]}
+{"disease": "肝郁痰热证", "knowledge": ["弦脉", "数脉", "滑脉"]}
+{"disease": "忧伤神气证", "knowledge": ["弦脉"]}
+{"disease": "精气亏虚证", "knowledge": ["虚脉", "细脉"]}
+{"disease": "元阳欲脱证", "knowledge": ["微脉", "结脉", "代脉", "数脉"]}
+{"disease": "肝郁化热证", "knowledge": ["弦脉"]}
+{"disease": "阳亢扰神证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "心阴亏损证", "knowledge": ["细脉", "数脉", "结脉", "代脉"]}
+{"disease": "心血瘀滞证", "knowledge": ["涩脉"]}
+{"disease": "亡阳证", "knowledge": ["微脉", "虚脉", "浮脉"]}
+{"disease": "湿热化火证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "肝经风寒证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "肝阳实证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "心神不宁证", "knowledge": []}
+{"disease": "胆经郁热证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "湿热酿痰证", "knowledge": ["濡脉", "滑脉", "数脉"]}
+{"disease": "湿热火毒壅盛证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "心阳虚证", "knowledge": ["弱脉", "结脉"]}
+{"disease": "肝瘀血虚证", "knowledge": ["细脉", "涩脉", "虚脉"]}
+{"disease": "胆热移脑证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "燥伤真阴证", "knowledge": ["细脉", "涩脉", "虚脉"]}
+{"disease": "痰热搏结证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "脾经湿热证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "思虑伤脾证", "knowledge": ["细脉", "缓脉"]}
+{"disease": "外燥证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "胃寒虫扰证", "knowledge": ["弦脉", "迟脉"]}
+{"disease": "小肠证类", "knowledge": ["滑脉", "数脉", "弦脉"]}
+{"disease": "燥邪犯肺证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肝血瘀阻证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "湿浊下注证", "knowledge": ["缓脉", "濡脉"]}
+{"disease": "肝火炽盛证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "热邪入心证", "knowledge": ["疾脉", "数脉", "促脉", "结脉"]}
+{"disease": "瘀阻上焦证", "knowledge": ["涩脉", "弦脉"]}
+{"disease": "热盛气滞证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "脾虚不固证", "knowledge": ["弱脉"]}
+{"disease": "忧郁伤神证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "气虚络损证", "knowledge": ["虚脉"]}
+{"disease": "中虚脏寒证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "血不荣筋证", "knowledge": ["细脉"]}
+{"disease": "血虚唇燥证", "knowledge": ["细脉"]}
+{"disease": "胃阴虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "脾虚血亏证", "knowledge": ["细脉", "虚脉"]}
+{"disease": "暑湿袭表证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "胃火上炎证", "knowledge": ["洪脉", "数脉"]}
+{"disease": "胆火上逆证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "虫结证", "knowledge": []}
+{"disease": "燥痰阻肺证", "knowledge": ["细脉", "涩脉", "数脉"]}
+{"disease": "湿热犯腰证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "胃实证", "knowledge": ["实脉"]}
+{"disease": "胃阳虚血瘀证", "knowledge": ["沉脉", "迟脉", "涩脉"]}
+{"disease": "肺气不足证", "knowledge": ["虚脉", "弱脉"]}
+{"disease": "脾虚湿蕴证", "knowledge": ["濡脉", "缓脉", "细脉", "滑脉"]}
+{"disease": "胃滞气逆证", "knowledge": ["弦脉", "数脉", "滑脉"]}
+{"disease": "胃阳虚气滞证", "knowledge": ["沉脉", "迟脉", "虚脉"]}
+{"disease": "热盛血瘀证", "knowledge": ["数脉"]}
+{"disease": "热郁胆腑证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肺阴不足证", "knowledge": ["细脉", "数脉"]}
+{"disease": "实火证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "肺阴虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "热陷厥阴证", "knowledge": ["滑脉", "数脉", "涩脉", "沉脉", "伏脉"]}
+{"disease": "胃虚证", "knowledge": ["虚脉", "细脉"]}
+{"disease": "气营两虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "热扰胸膈证", "knowledge": ["数脉"]}
+{"disease": "阴虚耳窍失濡证", "knowledge": ["细脉", "数脉"]}
+{"disease": "伤食证", "knowledge": ["滑脉"]}
+{"disease": "暑热证", "knowledge": []}
+{"disease": "痰气证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "脾虚湿困证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "肾虚不固证", "knowledge": ["弱脉"]}
+{"disease": "肺气虚证", "knowledge": ["弱脉"]}
+{"disease": "囊虫侵脑证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "肠热气滞证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "外伤损目证", "knowledge": []}
+{"disease": "肾气虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "邪热内闭证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "肠道气滞证", "knowledge": ["弦脉"]}
+{"disease": "大肠虚证", "knowledge": ["虚脉", "细脉"]}
+{"disease": "肝风痰浊证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "膀胱失约证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "心经虚火犯目证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肾衰邪陷证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "热在营血证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "肾中寒证", "knowledge": ["沉脉", "迟脉", "紧脉"]}
+{"disease": "大肠虚寒证", "knowledge": ["沉脉", "迟脉", "虚脉"]}
+{"disease": "虫扰魄门证", "knowledge": []}
+{"disease": "肾精亏虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "心肺热毒犯目证", "knowledge": ["数脉"]}
+{"disease": "肾经虚惫证", "knowledge": ["沉脉", "细脉", "弦脉"]}
+{"disease": "心小肠兼证", "knowledge": []}
+{"disease": "湿浊内蕴证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "心血瘀阻证", "knowledge": ["细脉", "涩脉", "结脉", "代脉"]}
+{"disease": "肾阳虚证", "knowledge": ["沉脉", "弱脉"]}
+{"disease": "阳虚失煦证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "膀胱瘀热证", "knowledge": ["涩脉", "数脉"]}
+{"disease": "脾虚痰盛证", "knowledge": ["濡脉", "细脉", "滑脉"]}
+{"disease": "湿浊冲心证", "knowledge": ["弦脉", "缓脉"]}
+{"disease": "热结肠燥证", "knowledge": ["沉脉", "数脉"]}
+{"disease": "脾虚气滞证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "虫痰互结证", "knowledge": ["滑脉"]}
+{"disease": "热与血结证", "knowledge": ["沉脉", "实脉", "涩脉"]}
+{"disease": "火盛伤阴证", "knowledge": ["细脉", "数脉", "滑脉"]}
+{"disease": "心肺气虚证", "knowledge": ["弱脉"]}
+{"disease": "肺经燥热证", "knowledge": ["细脉", "数脉"]}
+{"disease": "外伤内耳证", "knowledge": []}
+{"disease": "虚火上炎证", "knowledge": ["细脉", "数脉"]}
+{"disease": "脾失健运证", "knowledge": ["弦脉", "滑脉", "实脉"]}
+{"disease": "心脾气血两虚证", "knowledge": ["细脉", "弱脉", "结脉", "代脉"]}
+{"disease": "肝胆兼证", "knowledge": []}
+{"disease": "肝胆热毒犯目证", "knowledge": ["数脉"]}
+{"disease": "燥邪证", "knowledge": []}
+{"disease": "胃火上逆证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "毒腐肌骨证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "肝胆热毒证", "knowledge": ["弦脉", "洪脉", "数脉"]}
+{"disease": "热入血分证", "knowledge": ["数脉"]}
+{"disease": "心脾湿热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "气不摄精证", "knowledge": ["虚脉", "弱脉"]}
+{"disease": "虚火证", "knowledge": ["细脉", "数脉"]}
+{"disease": "心肝兼证", "knowledge": []}
+{"disease": "肝胆湿热气滞证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "热盛动风证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肝旺脾虚证", "knowledge": ["弦脉", "缓脉"]}
+{"disease": "脾胃积热犯目证", "knowledge": ["数脉"]}
+{"disease": "心肾阳虚证", "knowledge": ["沉脉", "迟脉", "弱脉"]}
+{"disease": "肝脾气滞证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "肝肠气滞证", "knowledge": ["弦脉"]}
+{"disease": "肺燥阴虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肝脾不调证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "热灼真阴证", "knowledge": ["细脉", "涩脉", "数脉"]}
+{"disease": "脾胃实热犯唇证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "肾虚失约证", "knowledge": ["虚脉", "弱脉"]}
+{"disease": "大肠热结证", "knowledge": ["沉脉", "实脉", "数脉"]}
+{"disease": "热盛伤津证", "knowledge": ["细脉", "数脉"]}
+{"disease": "正虚毒炽证", "knowledge": ["细脉", "数脉"]}
+{"disease": "筋伤筋断证", "knowledge": ["涩脉", "紧脉"]}
+{"disease": "温燥伤津证", "knowledge": ["细脉", "数脉", "涩脉"]}
+{"disease": "脾胃伏热证", "knowledge": ["数脉"]}
+{"disease": "脾胃邪热上犯证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "脾肺气阴两虚证", "knowledge": ["沉脉", "弱脉"]}
+{"disease": "肾虚寒湿证", "knowledge": ["濡脉", "缓脉", "迟脉"]}
+{"disease": "脾肝兼证", "knowledge": []}
+{"disease": "脾胃失调证", "knowledge": []}
+{"disease": "热结下焦证", "knowledge": ["沉脉", "实脉", "细脉", "数脉"]}
+{"disease": "热盛伤络证", "knowledge": ["洪脉", "数脉", "弦脉"]}
+{"disease": "脾胃气虚证", "knowledge": ["缓脉", "弱脉"]}
+{"disease": "邪毒在表证", "knowledge": ["浮脉"]}
+{"disease": "脾肺气虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "脾肾阴虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肺脾气虚证", "knowledge": ["弱脉"]}
+{"disease": "脾肾气虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "心脾实热证", "knowledge": ["数脉", "实脉"]}
+{"disease": "心脏兼证类", "knowledge": ["浮脉", "沉脉", "迟脉", "数脉"]}
+{"disease": "脾胃阳虚证", "knowledge": ["沉脉", "迟脉", "虚脉"]}
+{"disease": "心移热小肠证", "knowledge": ["数脉"]}
+{"disease": "肺肾气虚证", "knowledge": ["弱脉"]}
+{"disease": "燥毒伤阴证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "气轮热毒证", "knowledge": ["数脉"]}
+{"disease": "咽喉证类", "knowledge": []}
+{"disease": "眼证类", "knowledge": []}
+{"disease": "心肝血虚夹瘀证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "脾虚肝热犯目证", "knowledge": ["弦脉"]}
+{"disease": "心肝两虚证", "knowledge": ["细脉", "弱脉", "结脉", "代脉"]}
+{"disease": "肠胃寒湿证", "knowledge": ["迟脉", "弦脉", "濡脉", "缓脉"]}
+{"disease": "心脾兼证", "knowledge": []}
+{"disease": "肺肝兼证", "knowledge": []}
+{"disease": "心肺实热证", "knowledge": ["数脉"]}
+{"disease": "肉轮血瘀证", "knowledge": ["细脉", "涩脉", "弦脉", "紧脉"]}
+{"disease": "水轮痰湿证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "邪恋耳窍证", "knowledge": ["细脉", "涩脉", "虚脉"]}
+{"disease": "心肝热炽证", "knowledge": ["弦脉", "数脉", "实脉"]}
+{"disease": "热邪壅肺证", "knowledge": ["数脉"]}
+{"disease": "虫毒侵肺证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "血轮实热证", "knowledge": ["数脉"]}
+{"disease": "鼻证类", "knowledge": []}
+{"disease": "水轮气虚血瘀证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "虚火灼龈证", "knowledge": ["细脉", "数脉"]}
+{"disease": "鼻梁内陷证", "knowledge": []}
+{"disease": "耳证类", "knowledge": []}
+{"disease": "阴虚齿燥证", "knowledge": ["细脉", "数脉"]}
+{"disease": "心肝阴虚证", "knowledge": ["细脉", "疾脉"]}
+{"disease": "热入心营证", "knowledge": ["细脉", "数脉"]}
+{"disease": "食毒内陷证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "经脉瘀阻证", "knowledge": ["沉脉", "紧脉"]}
+{"disease": "肝脾血瘀证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "风热犯齿证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "毒蕴肌肤证", "knowledge": ["滑脉", "数脉", "弦脉"]}
+{"disease": "毒侵肺卫证", "knowledge": ["滑脉", "数脉", "浮脉"]}
+{"disease": "督脉阳虚证", "knowledge": ["虚脉"]}
+{"disease": "毒邪内闭证", "knowledge": ["滑脉", "数脉", "实脉", "沉脉", "细脉", "迟脉"]}
+{"disease": "余毒攻窜证", "knowledge": []}
+{"disease": "冲任失调证", "knowledge": []}
+{"disease": "任督亏虚证", "knowledge": ["沉脉", "细脉", "弱脉"]}
+{"disease": "痰气互结证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "寒毒瘀阻证", "knowledge": ["沉脉", "迟脉", "涩脉"]}
+{"disease": "邪犯厥阴证", "knowledge": ["沉脉"]}
+{"disease": "毒邪内攻证", "knowledge": ["洪脉", "数脉", "弦脉", "滑脉"]}
+{"disease": "湿毒中阻证", "knowledge": ["缓脉", "弦脉"]}
+{"disease": "冲脉气结证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "气轮证", "knowledge": []}
+{"disease": "湿毒蕴结证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "手少阳三焦经证", "knowledge": []}
+{"disease": "相火妄动证", "knowledge": ["细脉", "数脉"]}
+{"disease": "手厥阴心包经证", "knowledge": ["沉脉", "数脉", "弦脉"]}
+{"disease": "冲任不固证", "knowledge": ["沉脉", "细脉", "弱脉"]}
+{"disease": "维脉虚损证", "knowledge": ["细脉", "虚脉"]}
+{"disease": "热伤肾阴证", "knowledge": ["虚脉", "细脉", "数脉", "结脉", "代脉"]}
+{"disease": "下焦温热证", "knowledge": ["虚脉"]}
+{"disease": "气分证", "knowledge": ["洪脉", "数脉"]}
+{"disease": "火毒外袭证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "冲脉虚寒证", "knowledge": ["细脉", "弦脉"]}
+{"disease": "火毒窜络证", "knowledge": ["紧脉", "数脉"]}
+{"disease": "齿证类", "knowledge": ["数脉", "涩脉"]}
+{"disease": "风火犯齿证", "knowledge": ["弦脉", "紧脉", "数脉"]}
+{"disease": "营分证", "knowledge": ["细脉", "数脉"]}
+{"disease": "火热邪毒壅盛证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "肺胃热盛证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "风盛挛急证", "knowledge": ["弦脉"]}
+{"disease": "风邪中络证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "火毒入营血证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "疫毒内闭证", "knowledge": []}
+{"disease": "风邪证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "阳明发黄证", "knowledge": ["弦脉", "数脉", "滑脉"]}
+{"disease": "风毒入督证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "热留阴分证", "knowledge": ["沉脉", "细脉", "数脉", "虚脉"]}
+{"disease": "风热湿毒证", "knowledge": ["滑脉", "数脉", "浮脉"]}
+{"disease": "任脉不通证", "knowledge": ["沉脉", "弦脉", "紧脉"]}
+{"disease": "脐腹中寒证", "knowledge": ["沉脉", "紧脉"]}
+{"disease": "气分湿热证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "寒滞肠道证", "knowledge": ["沉脉", "迟脉"]}
+{"disease": "风火攻目证", "knowledge": ["浮脉", "弦脉", "数脉"]}
+{"disease": "血分证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "风阳痰火证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "火毒内传证", "knowledge": []}
+{"disease": "阴虚齿龈失养证", "knowledge": ["细脉", "数脉"]}
+{"disease": "暑伤心肾证", "knowledge": ["细脉", "数脉", "芤脉"]}
+{"disease": "火毒内攻证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "正虚毒留证", "knowledge": []}
+{"disease": "寒湿困脾证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "里寒证", "knowledge": ["沉脉", "迟脉", "微脉", "细脉"]}
+{"disease": "肉轮证", "knowledge": []}
+{"disease": "暑入心包证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "邪扰胸膈证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "暑伤血络证", "knowledge": ["数脉"]}
+{"disease": "湿阻筋络证", "knowledge": ["濡脉", "沉脉"]}
+{"disease": "水湿浸渍证", "knowledge": ["沉脉", "缓脉"]}
+{"disease": "邪伏膜原证", "knowledge": []}
+{"disease": "血轮证", "knowledge": []}
+{"disease": "风热犯鼻证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "脾虚肝旺犯目证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "湿热蕴结肛门证", "knowledge": ["沉脉", "滑脉", "数脉"]}
+{"disease": "寒湿犯腰证", "knowledge": ["沉脉", "缓脉", "迟脉"]}
+{"disease": "湿热瘀滞证", "knowledge": ["滑脉", "涩脉"]}
+{"disease": "风阳证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "寒湿伤肾证", "knowledge": ["濡脉", "沉脉", "细脉"]}
+{"disease": "寒饮伏肺证", "knowledge": ["沉脉", "弦脉", "滑脉"]}
+{"disease": "邪热壅结证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "湿邪浸渍证", "knowledge": ["沉脉", "缓脉"]}
+{"disease": "湿浊困阻证", "knowledge": ["沉脉", "迟脉"]}
+{"disease": "风湿痹阻证", "knowledge": ["濡脉", "细脉"]}
+{"disease": "火毒犯齿证", "knowledge": ["数脉"]}
+{"disease": "寒饮困脾证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "邪闭清窍证", "knowledge": ["实脉", "弦脉", "滑脉", "数脉"]}
+{"disease": "虚火灼络证", "knowledge": ["细脉", "数脉", "虚脉"]}
+{"disease": "毒燔气营证", "knowledge": ["数脉", "实脉"]}
+{"disease": "肾虚齿动证", "knowledge": ["虚脉", "弱脉"]}
+{"disease": "水气凌心证", "knowledge": ["沉脉", "迟脉", "细脉", "促脉", "结脉", "代脉"]}
+{"disease": "风湿凌目证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "风毒入里证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "燥毒证", "knowledge": []}
+{"disease": "热邪留恋证", "knowledge": ["细脉", "数脉"]}
+{"disease": "湿热伤阴证", "knowledge": ["细脉", "数脉"]}
+{"disease": "湿浊蒙窍证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "热炽气分证", "knowledge": ["洪脉", "数脉"]}
+{"disease": "暑伤肺络证", "knowledge": ["数脉", "虚脉"]}
+{"disease": "余毒伤阴证", "knowledge": ["细脉", "数脉"]}
+{"disease": "邪毒内扰证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "足阳明胃经证", "knowledge": []}
+{"disease": "邪热郁蒸证", "knowledge": ["洪脉", "滑脉"]}
+{"disease": "疫毒攻目证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "火毒攻舌证", "knowledge": ["数脉"]}
+{"disease": "阴火乘脾证", "knowledge": ["濡脉", "数脉", "浮脉", "缓脉", "弱脉"]}
+{"disease": "虚陷证", "knowledge": ["沉脉", "细脉", "虚脉", "数脉"]}
+{"disease": "痰湿上冲证", "knowledge": ["滑脉"]}
+{"disease": "痰湿流注证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "风毒证", "knowledge": []}
+{"disease": "湿热毒证", "knowledge": ["滑脉", "数脉", "濡脉"]}
+{"disease": "湿毒下注证", "knowledge": ["缓脉", "濡脉"]}
+{"disease": "虫毒内陷证", "knowledge": ["沉脉", "细脉", "数脉"]}
+{"disease": "蛇毒内陷证", "knowledge": ["细脉", "数脉"]}
+{"disease": "痰湿蕴脾证", "knowledge": ["滑脉", "缓脉"]}
+{"disease": "痰浊阻胃证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "寒毒证", "knowledge": ["沉脉", "紧脉"]}
+{"disease": "络伤出血证", "knowledge": []}
+{"disease": "火毒壅滞证", "knowledge": ["数脉"]}
+{"disease": "经气不利证", "knowledge": ["弦脉", "涩脉", "紧脉"]}
+{"disease": "痰饮证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "痰热气滞证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "情志郁结证", "knowledge": ["弦脉"]}
+{"disease": "火毒入营证", "knowledge": ["细脉", "数脉"]}
+{"disease": "痰毒壅喉证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "湿毒证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "虚寒证", "knowledge": ["沉脉", "迟脉", "细脉", "弱脉"]}
+{"disease": "悲忧伤气证", "knowledge": ["沉脉", "细脉", "微脉", "数脉"]}
+{"disease": "痰核留结证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "麻毒陷肺证", "knowledge": ["滑脉", "数脉", "细脉"]}
+{"disease": "疫毒伤络证", "knowledge": ["洪脉", "数脉", "弦脉", "滑脉"]}
+{"disease": "瘀浊阻塞证", "knowledge": ["涩脉"]}
+{"disease": "痰火壅结证", "knowledge": ["滑脉", "数脉", "弦脉"]}
+{"disease": "虫积化疳证", "knowledge": ["弱脉"]}
+{"disease": "痰热壅肺证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "痰热阻肺证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "痰湿犯肺证", "knowledge": ["濡脉", "缓脉", "浮脉", "弦脉"]}
+{"disease": "食积胃痛证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "痰火内蕴证", "knowledge": ["滑脉", "数脉", "弦脉"]}
+{"disease": "怒动肝火证", "knowledge": ["弦脉", "实脉"]}
+{"disease": "外伤动胎证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "风火蔽窍证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "外伤目络证", "knowledge": []}
+{"disease": "吸虫侵脑证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "外伤损耳证", "knowledge": []}
+{"disease": "外伤耳廓证", "knowledge": []}
+{"disease": "气滞痰凝证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "瘀痰证", "knowledge": ["弦脉", "滑脉", "涩脉"]}
+{"disease": "寒凝阳虚证", "knowledge": ["沉脉", "迟脉"]}
+{"disease": "瘀阻气闭证", "knowledge": ["涩脉"]}
+{"disease": "阴血不足证", "knowledge": ["细脉"]}
+{"disease": "气随血脱证", "knowledge": ["微脉", "虚脉"]}
+{"disease": "气虚不运证", "knowledge": ["虚脉"]}
+{"disease": "毒邪证", "knowledge": ["数脉", "滑脉", "紧脉", "促脉"]}
+{"disease": "气血痹阻证", "knowledge": ["细脉", "涩脉", "弦脉"]}
+{"disease": "饮停中耳证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "气血上逆证", "knowledge": ["弦脉", "数脉", "实脉"]}
+{"disease": "寒痰聚胃证", "knowledge": ["弦脉", "缓脉", "滑脉"]}
+{"disease": "食积发热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "气虚湿困证", "knowledge": ["濡脉", "浮脉"]}
+{"disease": "气闭证", "knowledge": ["沉脉", "紧脉"]}
+{"disease": "痰浊内蕴证", "knowledge": ["沉脉", "滑脉"]}
+{"disease": "痰蒙心窍证", "knowledge": ["滑脉", "数脉", "弦脉"]}
+{"disease": "痰饮上逆证", "knowledge": ["弦脉", "滑脉", "迟脉", "缓脉"]}
+{"disease": "气虚余热证", "knowledge": ["细脉", "数脉", "虚脉"]}
+{"disease": "气虚不摄证", "knowledge": ["虚脉", "弱脉"]}
+{"disease": "气逆证", "knowledge": []}
+{"disease": "血虚耳燥证", "knowledge": ["细脉"]}
+{"disease": "气血衰败证", "knowledge": ["虚脉", "细脉", "数脉"]}
+{"disease": "血瘀舌下证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "痰湿蒙蔽证", "knowledge": ["沉脉", "滑脉"]}
+{"disease": "痰热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "邪犯少腹证", "knowledge": ["沉脉", "紧脉", "滑脉", "涩脉"]}
+{"disease": "痧毒痹阻证", "knowledge": ["弦脉", "紧脉", "滑脉", "数脉"]}
+{"disease": "气虚水停证", "knowledge": ["濡脉"]}
+{"disease": "营血虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "气血失调证", "knowledge": []}
+{"disease": "气血衰竭证", "knowledge": ["虚脉"]}
+{"disease": "元气欲脱证", "knowledge": ["微脉", "细脉", "结脉", "代脉"]}
+{"disease": "气阴亏虚证", "knowledge": ["细脉", "虚脉", "数脉"]}
+{"disease": "阴伤胃败证", "knowledge": ["细脉", "数脉"]}
+{"disease": "中气亏虚证", "knowledge": ["虚脉"]}
+{"disease": "血虚挟痰证", "knowledge": ["细脉", "滑脉"]}
+{"disease": "血热夹邪证", "knowledge": ["数脉", "滑脉", "弦脉"]}
+{"disease": "痰热结胸证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "阴伤证", "knowledge": ["细脉", "数脉"]}
+{"disease": "血瘀成积证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "阴虚血燥证", "knowledge": ["细脉", "数脉"]}
+{"disease": "气血两伤证", "knowledge": ["虚脉", "细脉", "涩脉"]}
+{"disease": "撞击伤目证", "knowledge": []}
+{"disease": "阴虚咽喉失濡证", "knowledge": ["细脉", "数脉"]}
+{"disease": "阴虚火旺证", "knowledge": ["细脉", "数脉"]}
+{"disease": "痰浊证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "气滞血瘀证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "阴虚阳浮证", "knowledge": ["细脉", "数脉"]}
+{"disease": "阳伤证", "knowledge": ["沉脉", "迟脉", "虚脉"]}
+{"disease": "血瘀气滞证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "血虚阳浮证", "knowledge": ["细脉", "洪脉"]}
+{"disease": "心阴血虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "寒燥伤阳证", "knowledge": ["沉脉", "迟脉"]}
+{"disease": "外寒伤阳证", "knowledge": ["沉脉", "迟脉", "弦脉", "紧脉"]}
+{"disease": "元阳亏虚证", "knowledge": ["沉脉", "迟脉", "弱脉"]}
+{"disease": "髓海不足证", "knowledge": ["细脉", "弱脉", "沉脉", "弦脉"]}
+{"disease": "心阳暴脱证", "knowledge": ["微脉", "芤脉"]}
+{"disease": "阴寒疫毒证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "血虚寒厥证", "knowledge": ["沉脉", "细脉", "微脉"]}
+{"disease": "心气虚衰证", "knowledge": ["虚脉", "结脉"]}
+{"disease": "精亏证", "knowledge": ["虚脉"]}
+{"disease": "阳实证", "knowledge": ["数脉", "滑脉", "实脉"]}
+{"disease": "阳虚寒凝证", "knowledge": ["沉脉", "迟脉"]}
+{"disease": "血枯证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "少腹湿热阻滞证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "心热兼夹证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "邪在营血证", "knowledge": ["细脉", "数脉"]}
+{"disease": "心阴不足证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肝血虚动风证", "knowledge": ["弱脉"]}
+{"disease": "肝气不足证", "knowledge": ["细脉", "弦脉", "虚脉"]}
+{"disease": "心虚血瘀证", "knowledge": ["细脉", "涩脉", "结脉", "代脉"]}
+{"disease": "胆腑郁热证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "肝经寒实证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "肝实热证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肝气虚证", "knowledge": ["虚脉", "弦脉", "弱脉"]}
+{"disease": "肝实证", "knowledge": ["弦脉", "紧脉", "数脉"]}
+{"disease": "脾气不升证", "knowledge": ["虚脉", "缓脉"]}
+{"disease": "肝郁阴虚证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "阴虚血热证", "knowledge": ["细脉", "数脉"]}
+{"disease": "胆腑虫扰证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "阴虚痰热证", "knowledge": ["细脉", "滑脉", "数脉"]}
+{"disease": "肝阳不足证", "knowledge": ["缓脉", "迟脉"]}
+{"disease": "肝郁痰凝证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "胃虚气滞证", "knowledge": ["弦脉"]}
+{"disease": "脾不统血证", "knowledge": ["弱脉"]}
+{"disease": "脾阳不足证", "knowledge": ["虚脉", "缓脉"]}
+{"disease": "脾虚火旺证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肝络瘀阻证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "肝阳化风证", "knowledge": ["弦脉"]}
+{"disease": "肝郁血瘀证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "肝经湿热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "胃虚血瘀证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "胃热气逆证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "胃寒气逆证", "knowledge": ["弦脉", "紧脉", "迟脉"]}
+{"disease": "胃实寒证", "knowledge": ["弦脉", "紧脉", "迟脉", "缓脉"]}
+{"disease": "肝证类", "knowledge": ["弦脉", "滑脉", "紧脉"]}
+{"disease": "伤乳证", "knowledge": []}
+{"disease": "脾虚痰凝证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "肝虚证", "knowledge": ["细脉", "弱脉", "虚脉"]}
+{"disease": "心证类", "knowledge": ["细脉", "数脉", "结脉", "代脉", "促脉"]}
+{"disease": "大肠津亏证", "knowledge": ["细脉", "数脉"]}
+{"disease": "痰结血瘀证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "肾气不足证", "knowledge": ["弱脉"]}
+{"disease": "胃寒证", "knowledge": ["沉脉", "迟脉"]}
+{"disease": "肺气郁痹证", "knowledge": ["弦脉"]}
+{"disease": "气虚痰结证", "knowledge": ["滑脉"]}
+{"disease": "脾证类", "knowledge": ["沉脉", "缓脉", "细脉", "弱脉"]}
+{"disease": "肾阳虚水泛证", "knowledge": ["沉脉", "迟脉", "虚脉"]}
+{"disease": "肺络瘀阻证", "knowledge": ["细脉", "弦脉", "涩脉"]}
+{"disease": "忧郁气结证", "knowledge": ["缓脉", "弦脉"]}
+{"disease": "心神惑乱证", "knowledge": ["弦脉"]}
+{"disease": "肾阴虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肺燥津伤证", "knowledge": ["浮脉", "细脉", "数脉"]}
+{"disease": "心肝血虚证", "knowledge": ["细脉"]}
+{"disease": "肠道实热证", "knowledge": ["实脉", "沉脉", "数脉"]}
+{"disease": "膀胱蓄血证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "肾经湿热证", "knowledge": ["濡脉", "数脉", "滑脉"]}
+{"disease": "膀胱蓄水证", "knowledge": ["沉脉", "弦脉", "紧脉"]}
+{"disease": "命门水亏证", "knowledge": ["沉脉", "细脉", "弱脉"]}
+{"disease": "心肺风热犯目证", "knowledge": ["数脉", "浮脉"]}
+{"disease": "膀胱湿热血瘀证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肝胆瘀滞证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "痰瘀兼夹证", "knowledge": ["涩脉", "滑脉"]}
+{"disease": "肝经气滞证", "knowledge": ["弦脉"]}
+{"disease": "肝脾气血两虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "心肾阴阳两虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "肝火犯胃证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "心肺阴虚证", "knowledge": ["细脉", "数脉", "促脉"]}
+{"disease": "心火上炎证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肺证类", "knowledge": ["浮脉", "沉脉", "迟脉", "数脉", "滑脉", "涩脉"]}
+{"disease": "肝胃血瘀证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "心肾两虚证", "knowledge": ["沉脉", "弱脉", "细脉", "数脉"]}
+{"disease": "肠热阴虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肾虚湿热证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "脾胃寒湿证", "knowledge": ["沉脉", "缓脉", "弦脉", "紧脉"]}
+{"disease": "湿热犯耳证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "心肝风火证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肾实证", "knowledge": ["实脉", "弦脉", "紧脉"]}
+{"disease": "命门火衰证", "knowledge": ["沉脉", "弱脉", "迟脉"]}
+{"disease": "肝胃气滞阴虚证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "气轮血瘀证", "knowledge": ["涩脉"]}
+{"disease": "脾胃积热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "肺脾两虚证", "knowledge": ["濡脉", "弱脉"]}
+{"disease": "肺热证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "胃气上逆证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "脾肾亏虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "肺燥伤阴证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "胃肠实热证", "knowledge": ["数脉", "实脉"]}
+{"disease": "水轮痰瘀互结证", "knowledge": ["弦脉", "涩脉", "濡脉", "缓脉"]}
+{"disease": "肺肾阴虚证", "knowledge": ["沉脉", "细脉", "数脉"]}
+{"disease": "水轮气虚证", "knowledge": ["弱脉"]}
+{"disease": "血轮热毒证", "knowledge": ["数脉"]}
+{"disease": "脾胃实热证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "带脉不固证", "knowledge": ["缓脉", "弱脉"]}
+{"disease": "太阳蓄水证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "下焦热盛证", "knowledge": ["数脉"]}
+{"disease": "肺经瘀阻证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "风轮证", "knowledge": []}
+{"disease": "脾肾两虚证", "knowledge": ["虚脉", "细脉", "沉脉"]}
+{"disease": "火毒凝结证", "knowledge": ["数脉"]}
+{"disease": "中焦温热证", "knowledge": ["数脉", "实脉"]}
+{"disease": "热毒蕴结大肠证", "knowledge": ["数脉"]}
+{"disease": "疫毒证", "knowledge": []}
+{"disease": "阳明头痛证", "knowledge": ["洪脉"]}
+{"disease": "虫毒风热结肤证", "knowledge": ["滑脉", "数脉", "浮脉"]}
+{"disease": "脾肾兼证", "knowledge": ["沉脉", "细脉", "涩脉", "虚脉"]}
+{"disease": "太阳腑证", "knowledge": ["浮脉", "沉脉", "涩脉"]}
+{"disease": "阴蹻脉证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "脓毒蕴积证", "knowledge": ["滑脉", "数脉", "弦脉", "紧脉"]}
+{"disease": "胞宫虚寒证", "knowledge": ["沉脉", "弱脉"]}
+{"disease": "寒凝冲任证", "knowledge": ["沉脉", "弦脉", "紧脉"]}
+{"disease": "任脉虚损证", "knowledge": ["细脉", "虚脉"]}
+{"disease": "足太阳膀胱经证", "knowledge": []}
+{"disease": "干陷证", "knowledge": ["虚脉", "数脉"]}
+{"disease": "食毒蕴肤证", "knowledge": []}
+{"disease": "疫毒引睾窜腹证", "knowledge": ["数脉"]}
+{"disease": "虫毒袭肤证", "knowledge": []}
+{"disease": "胞宫血热证", "knowledge": ["数脉"]}
+{"disease": "虫毒蕴肤证", "knowledge": []}
+{"disease": "药毒证", "knowledge": []}
+{"disease": "厥热胜复证", "knowledge": ["微脉"]}
+{"disease": "火毒攻喉证", "knowledge": ["数脉", "实脉"]}
+{"disease": "太阳蓄血证", "knowledge": ["沉脉", "涩脉", "结脉"]}
+{"disease": "肾脏兼证类", "knowledge": ["沉脉", "细脉", "弱脉"]}
+{"disease": "虫毒结聚证", "knowledge": ["滑脉"]}
+{"disease": "脾胃湿热证", "knowledge": ["濡脉", "数脉", "滑脉"]}
+{"disease": "蛇毒证", "knowledge": []}
+{"disease": "脓毒证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "痰饮停胃证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "饮停胸胁证", "knowledge": ["沉脉", "弦脉", "滑脉"]}
+{"disease": "痰饮内阻证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "胎毒蕴热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "痰阻气逆证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "痰浊蒙窍证", "knowledge": ["滑脉"]}
+{"disease": "痰湿蒙塞清窍证", "knowledge": ["滑脉"]}
+{"disease": "痰气郁结证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "燥伤鼻窍证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "冲脉证", "knowledge": ["弱脉", "涩脉"]}
+{"disease": "痰饮内盛证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "火毒蕴结证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "蛊毒侵肺证", "knowledge": ["细脉", "弦脉", "数脉"]}
+{"disease": "药毒内陷证", "knowledge": ["促脉", "数脉", "结脉", "代脉", "浮脉", "细脉"]}
+{"disease": "饮留胃肠证", "knowledge": ["沉脉", "滑脉"]}
+{"disease": "寒滞经脉证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "痰湿阻结证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "痰湿泛耳证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "痰浊上蒙证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "水毒证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "痰热阻结胞睑证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "痰湿阻胞证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "痰湿阻结胞睑证", "knowledge": ["滑脉", "缓脉"]}
+{"disease": "痰湿中阻证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "痰湿下阻证", "knowledge": ["沉脉", "滑脉"]}
+{"disease": "痰浊凝聚宗筋证", "knowledge": ["滑脉"]}
+{"disease": "痰浊闭塞证", "knowledge": ["滑脉", "迟脉"]}
+{"disease": "痰浊凝聚声门证", "knowledge": ["滑脉"]}
+{"disease": "痰阻精室证", "knowledge": ["沉脉", "细脉", "滑脉"]}
+{"disease": "痰热瘀肺证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "痰湿聚胃证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "痰热蕴结精室证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "药毒伤胎证", "knowledge": ["疾脉", "结脉"]}
+{"disease": "痰瘀阻膈证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "蛇毒上攻证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "痰火瘀闭证", "knowledge": ["滑脉", "数脉", "沉脉", "伏脉"]}
+{"disease": "痰火扰神证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "痰浊兼夹证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "痰热动风证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "足少阴肾经证", "knowledge": ["沉脉", "细脉", "弱脉"]}
+{"disease": "心肾兼证", "knowledge": ["虚脉", "细脉", "涩脉", "弦脉"]}
+{"disease": "痰火犯肺证", "knowledge": ["数脉"]}
+{"disease": "络脉空虚证", "knowledge": ["弦脉", "虚脉"]}
+{"disease": "痰热闭肺证", "knowledge": ["滑脉", "数脉", "细脉"]}
+{"disease": "痰气壅实证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "痰火兼夹证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "营气虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "厥阴热证", "knowledge": ["细脉", "滑脉", "疾脉"]}
+{"disease": "瘀热互结证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "痰食证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "痰热腑实证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "瘀阻经络证", "knowledge": ["涩脉", "弦脉"]}
+{"disease": "瘀阻下焦证", "knowledge": ["沉脉", "涩脉"]}
+{"disease": "火毒攻目证", "knowledge": ["数脉", "实脉"]}
+{"disease": "痰热兼夹证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "忧思气郁证", "knowledge": ["弦脉"]}
+{"disease": "瘀毒化热证", "knowledge": ["数脉"]}
+{"disease": "痰浊壅塞证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "乳食伤胃证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "虫寄皮下证", "knowledge": ["滑脉"]}
+{"disease": "痰火证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "元气不足证", "knowledge": ["虚脉", "微脉", "细脉"]}
+{"disease": "乳食积滞证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "血瘀耳窍证", "knowledge": ["涩脉"]}
+{"disease": "外伤阴肿证", "knowledge": ["沉脉", "紧脉"]}
+{"disease": "外伤筋强证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "石阻气机证", "knowledge": ["沉脉", "弦脉", "紧脉"]}
+{"disease": "瘀滞证", "knowledge": ["涩脉", "弦脉"]}
+{"disease": "其他疫毒证", "knowledge": ["数脉", "滑脉", "紧脉"]}
+{"disease": "瘀闭血脉证", "knowledge": ["弦脉", "紧脉", "细脉", "涩脉"]}
+{"disease": "瘀热伤阴证", "knowledge": ["沉脉", "涩脉"]}
+{"disease": "眼珠破损证", "knowledge": []}
+{"disease": "瘀水交阻证", "knowledge": ["涩脉"]}
+{"disease": "暴怒伤肝证", "knowledge": ["弦脉", "数脉", "滑脉", "实脉"]}
+{"disease": "瘀阻肾络证", "knowledge": ["沉脉", "细脉", "涩脉"]}
+{"disease": "外伤瘀滞化脓证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "痰闭证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "痰热内闭心窍证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "伤酒头痛证", "knowledge": ["弦脉", "数脉", "滑脉"]}
+{"disease": "蛔结肠闭证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "气机阻滞证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "气滞证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "气陷证", "knowledge": ["弱脉"]}
+{"disease": "酒毒伤神证", "knowledge": []}
+{"disease": "气不摄血证", "knowledge": ["弱脉"]}
+{"disease": "外伤皮肉证", "knowledge": []}
+{"disease": "瘀滞化热证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "瘀痰入络证", "knowledge": ["涩脉", "滑脉"]}
+{"disease": "瘀阻脉络证", "knowledge": ["细脉", "沉脉", "涩脉"]}
+{"disease": "气虚咽喉失充证", "knowledge": ["弱脉"]}
+{"disease": "虫积证", "knowledge": ["弦脉"]}
+{"disease": "瘀血内停证", "knowledge": ["细脉", "涩脉", "弦脉", "紧脉"]}
+{"disease": "气滞痰阻证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "痰浊化热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "痰火劫阴证", "knowledge": ["细脉", "滑脉", "数脉"]}
+{"disease": "筋伤骨断证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "气虚饮停证", "knowledge": ["细脉", "弦脉", "滑脉"]}
+{"disease": "营卫不足证", "knowledge": ["虚脉", "细脉"]}
+{"disease": "鼻伤骨折证", "knowledge": ["弦脉", "紧脉", "数脉"]}
+{"disease": "外伤损鼻证", "knowledge": []}
+{"disease": "惊恐伤神证", "knowledge": ["伏脉", "结脉", "动脉"]}
+{"disease": "气血凝滞证", "knowledge": ["涩脉", "沉脉"]}
+{"disease": "气滞兼夹证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "血虚寒凝证", "knowledge": ["沉脉", "细脉", "涩脉"]}
+{"disease": "血寒证", "knowledge": ["沉脉", "紧脉", "迟脉"]}
+{"disease": "血虚邪恋证", "knowledge": ["细脉"]}
+{"disease": "气血两虚动风证", "knowledge": ["虚脉", "细脉", "弱脉"]}
+{"disease": "血虚肠燥证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "上气不足证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "血虚津亏证", "knowledge": ["细脉", "涩脉", "虚脉"]}
+{"disease": "气阴两伤证", "knowledge": ["细脉", "数脉", "散脉"]}
+{"disease": "瘀血兼夹证", "knowledge": ["涩脉"]}
+{"disease": "气虚耳窍失充证", "knowledge": ["弱脉"]}
+{"disease": "气血瘀滞鼻窍证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "腑气不通证", "knowledge": ["沉脉", "涩脉", "实脉"]}
+{"disease": "血瘀气逆证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "血热兼夹证", "knowledge": ["数脉", "滑脉", "涩脉"]}
+{"disease": "血虚感冒证", "knowledge": ["浮脉", "细脉", "虚脉"]}
+{"disease": "痰火动风证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "气衰血脱证", "knowledge": ["微脉"]}
+{"disease": "气虚阳微证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "瘀热入络证", "knowledge": ["细脉", "涩脉", "数脉"]}
+{"disease": "气虚证", "knowledge": ["虚脉"]}
+{"disease": "气血两虚兼夹证", "knowledge": ["虚脉"]}
+{"disease": "血不养心证", "knowledge": ["细脉", "结脉", "代脉", "数脉", "促脉"]}
+{"disease": "气血瘀滞证", "knowledge": ["涩脉"]}
+{"disease": "阴毒证", "knowledge": ["沉脉", "迟脉"]}
+{"disease": "气虚络瘀证", "knowledge": ["沉脉", "细脉", "涩脉"]}
+{"disease": "气虚寒凝证", "knowledge": ["沉脉", "迟脉", "弦脉", "紧脉"]}
+{"disease": "血虚风盛证", "knowledge": ["细脉"]}
+{"disease": "气阴耗竭证", "knowledge": ["虚脉", "细脉", "弱脉", "结脉", "代脉"]}
+{"disease": "气血两虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "血虚挟瘀证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "气阴两虚证", "knowledge": ["虚脉", "细脉", "缓脉"]}
+{"disease": "惊恐气逆证", "knowledge": ["数脉", "促脉"]}
+{"disease": "血虚络损证", "knowledge": ["细脉"]}
+{"disease": "阴虚痰恋证", "knowledge": ["细脉", "滑脉"]}
+{"disease": "阴虚血瘀证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "阴虚感冒证", "knowledge": ["浮脉", "细脉", "数脉"]}
+{"disease": "血燥失养证", "knowledge": ["细脉", "虚脉"]}
+{"disease": "肝阴虚血瘀证", "knowledge": ["细脉", "数脉", "涩脉"]}
+{"disease": "阴虚火炽证", "knowledge": ["细脉", "数脉"]}
+{"disease": "阴虚毒恋证", "knowledge": ["细脉", "数脉"]}
+{"disease": "血瘀动血证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "阴虚精亏证", "knowledge": ["虚脉", "细脉"]}
+{"disease": "阴精亏虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "阴液亏虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "血瘀化热证", "knowledge": ["涩脉", "数脉"]}
+{"disease": "虫侵于脑证", "knowledge": []}
+{"disease": "腑实阴伤证", "knowledge": ["沉脉", "细脉", "数脉"]}
+{"disease": "血热瘀滞证", "knowledge": ["细脉", "数脉"]}
+{"disease": "气虚发热证", "knowledge": ["虚脉", "数脉"]}
+{"disease": "痰浊下阻证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "阴液亏脱证", "knowledge": ["虚脉", "细脉", "微脉"]}
+{"disease": "痰浊壅结外耳证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "阳虚寒厥证", "knowledge": ["沉脉", "迟脉", "微脉"]}
+{"disease": "饮食积滞证", "knowledge": ["滑脉", "沉脉", "实脉"]}
+{"disease": "痰阻心脉证", "knowledge": ["滑脉", "迟脉"]}
+{"disease": "阴虚水停证", "knowledge": ["濡脉", "细脉"]}
+{"disease": "阴虚鼻窍失濡证", "knowledge": ["细脉", "数脉"]}
+{"disease": "伤酒证", "knowledge": []}
+{"disease": "阳虚痰凝证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "阳虚鼻窍失煦证", "knowledge": ["弱脉"]}
+{"disease": "外伤瘀滞证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "心虚证", "knowledge": ["虚脉", "细脉"]}
+{"disease": "虫积肠道证", "knowledge": ["弦脉"]}
+{"disease": "髓虚骨弱证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "血热耗阴证", "knowledge": ["数脉", "虚脉"]}
+{"disease": "干血内结证", "knowledge": ["沉脉", "细脉", "涩脉"]}
+{"disease": "阴虚热盛证", "knowledge": ["细脉", "数脉"]}
+{"disease": "心气血两虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "瘀血内结证", "knowledge": ["沉脉", "涩脉"]}
+{"disease": "津液亏涸证", "knowledge": ["细脉", "数脉"]}
+{"disease": "阴虚兼夹证", "knowledge": []}
+{"disease": "阳损及阴证", "knowledge": ["迟脉", "缓脉"]}
+{"disease": "虫邪犯肺证", "knowledge": ["滑脉"]}
+{"disease": "心火炽盛证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "津气亏虚证", "knowledge": ["虚脉"]}
+{"disease": "肌肤失养证", "knowledge": ["细脉"]}
+{"disease": "阳虚寒湿阻络证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "阳气虚衰证", "knowledge": ["沉脉", "迟脉", "虚脉"]}
+{"disease": "阳虚寒滞证", "knowledge": ["沉脉", "迟脉"]}
+{"disease": "中气不足证", "knowledge": ["虚脉"]}
+{"disease": "津气两伤证", "knowledge": ["细脉", "虚脉"]}
+{"disease": "心阳虚衰证", "knowledge": ["微脉", "结脉", "代脉"]}
+{"disease": "伤酒呕血证", "knowledge": ["数脉"]}
+{"disease": "心血虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "心阴虚火旺证", "knowledge": ["细脉", "数脉"]}
+{"disease": "血结胸证", "knowledge": ["涩脉", "结脉", "代脉"]}
+{"disease": "血瘀兼夹证", "knowledge": ["弦脉", "紧脉", "滑脉", "数脉", "涩脉"]}
+{"disease": "津枯肠结证", "knowledge": ["细脉", "弦脉", "数脉"]}
+{"disease": "阳虚毒恋证", "knowledge": ["虚脉", "数脉", "弱脉"]}
+{"disease": "心热证", "knowledge": ["数脉"]}
+{"disease": "心神劳伤证", "knowledge": ["细脉"]}
+{"disease": "心气阴两虚证", "knowledge": ["细脉", "弱脉", "数脉"]}
+{"disease": "血枯瘀阻证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "心阳虚血瘀证", "knowledge": ["弱脉", "涩脉", "结脉", "代脉"]}
+{"disease": "浊毒扰神证", "knowledge": ["濡脉", "沉脉", "伏脉", "细脉"]}
+{"disease": "心阴虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "心经积热证", "knowledge": ["数脉"]}
+{"disease": "气滞热壅证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "气闭神厥证", "knowledge": ["弦脉", "伏脉"]}
+{"disease": "心虚神怯证", "knowledge": ["弱脉", "结脉"]}
+{"disease": "肝血不足证", "knowledge": ["细脉"]}
+{"disease": "心气虚证", "knowledge": ["虚脉", "结脉"]}
+{"disease": "心脉气滞证", "knowledge": ["弦脉", "结脉", "代脉"]}
+{"disease": "心经实火犯目证", "knowledge": ["数脉"]}
+{"disease": "肝郁火旺证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "气脱证", "knowledge": ["细脉", "数脉"]}
+{"disease": "元气败脱证", "knowledge": ["微脉"]}
+{"disease": "胆汁瘀滞证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "血虚风袭证", "knowledge": ["细脉"]}
+{"disease": "血热化燥证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肝郁气逆证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "脾虚水泛证", "knowledge": ["濡脉", "弱脉"]}
+{"disease": "肝寒证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "肝热兼夹证", "knowledge": ["弦脉", "数脉", "滑脉", "细脉"]}
+{"disease": "火扰心神证", "knowledge": ["洪脉", "数脉"]}
+{"disease": "肝热证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肝郁证", "knowledge": ["弦脉"]}
+{"disease": "肝气虚血瘀证", "knowledge": ["沉脉", "弱脉", "涩脉"]}
+{"disease": "营卫不和证", "knowledge": ["缓脉"]}
+{"disease": "肝火痰热证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "津气欲脱证", "knowledge": ["微脉"]}
+{"disease": "阴虚内燥证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肝虚风动证", "knowledge": ["弦脉", "细脉", "实脉"]}
+{"disease": "肝瘀化热证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "肝郁气滞证", "knowledge": ["弦脉"]}
+{"disease": "胆气虚寒证", "knowledge": ["弦脉", "缓脉", "迟脉"]}
+{"disease": "肝络失宣证", "knowledge": ["弦脉", "细脉", "数脉"]}
+{"disease": "肝阴虚动风证", "knowledge": ["细脉", "弦脉", "数脉"]}
+{"disease": "心阴虚血瘀证", "knowledge": ["细脉", "数脉", "涩脉", "结脉", "代脉"]}
+{"disease": "阴虚肠燥证", "knowledge": ["细脉", "数脉"]}
+{"disease": "脾虚不摄证", "knowledge": ["弱脉"]}
+{"disease": "肝郁血热证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "阴虚气滞证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "阴虚痰阻证", "knowledge": ["细脉", "滑脉"]}
+{"disease": "脾阴不足证", "knowledge": ["细脉"]}
+{"disease": "肝经证", "knowledge": []}
+{"disease": "胆郁痰扰证", "knowledge": ["弦脉", "缓脉"]}
+{"disease": "脾阴虚证", "knowledge": ["缓脉", "细脉", "涩脉", "濡脉"]}
+{"disease": "肝阳虚证", "knowledge": ["沉脉", "迟脉", "虚脉"]}
+{"disease": "脾阳虚证", "knowledge": ["虚脉", "缓脉", "沉脉", "迟脉"]}
+{"disease": "脾寒证", "knowledge": ["沉脉", "迟脉"]}
+{"disease": "脾虚证", "knowledge": ["虚脉"]}
+{"disease": "肝瘀痰结证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "胆郁发黄证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "胆气虚证", "knowledge": ["弱脉"]}
+{"disease": "阴虚动血证", "knowledge": ["细脉", "数脉"]}
+{"disease": "阳虚耳窍失煦证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "脾阳虚水泛证", "knowledge": ["濡脉", "迟脉"]}
+{"disease": "脾气虚证", "knowledge": ["缓脉", "弱脉"]}
+{"disease": "脾气不足证", "knowledge": ["虚脉", "缓脉"]}
+{"disease": "胆热证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "脾虚动风证", "knowledge": ["迟脉", "缓脉"]}
+{"disease": "液脱证", "knowledge": ["细脉", "虚脉", "数脉"]}
+{"disease": "肝络证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "肝风内动证", "knowledge": ["弦脉"]}
+{"disease": "脾阳虚动风证", "knowledge": ["沉脉", "迟脉", "虚脉"]}
+{"disease": "胃热津伤证", "knowledge": ["洪脉", "数脉", "虚脉", "细脉"]}
+{"disease": "脾虚湿阻证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "脾热证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "脾阳虚衰证", "knowledge": ["沉脉", "缓脉", "虚脉"]}
+{"disease": "脾虚血燥证", "knowledge": ["细脉", "虚脉"]}
+{"disease": "胃火炽盛证", "knowledge": ["洪脉", "数脉"]}
+{"disease": "脾阳不振证", "knowledge": ["虚脉", "缓脉", "迟脉"]}
+{"disease": "胃阳虚证", "knowledge": ["沉脉", "迟脉", "虚脉"]}
+{"disease": "胃热阴虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "胃热兼夹证", "knowledge": ["数脉", "滑脉", "实脉"]}
+{"disease": "胆虚寒证", "knowledge": ["虚脉", "细脉"]}
+{"disease": "肺虚感寒证", "knowledge": ["浮脉", "弦脉", "细脉"]}
+{"disease": "胃燥津伤证", "knowledge": ["细脉", "弦脉"]}
+{"disease": "脾虚营亏证", "knowledge": ["弱脉"]}
+{"disease": "胃气虚证", "knowledge": ["弱脉"]}
+{"disease": "肝热动风证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "精髓亏虚证", "knowledge": ["虚脉", "沉脉"]}
+{"disease": "脾虚兼夹证", "knowledge": ["虚脉", "缓脉", "滑脉"]}
+{"disease": "脾经证", "knowledge": []}
+{"disease": "肺虚邪恋证", "knowledge": ["弱脉"]}
+{"disease": "肺气虚寒证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "大肠证类", "knowledge": []}
+{"disease": "肺阴耗伤证", "knowledge": ["细脉", "数脉", "虚脉"]}
+{"disease": "肺气阴两虚证", "knowledge": ["细脉", "虚脉"]}
+{"disease": "肺燥虚证", "knowledge": ["虚脉", "数脉"]}
+{"disease": "胃阴虚血瘀证", "knowledge": ["沉脉", "细脉", "涩脉"]}
+{"disease": "肺经湿热证", "knowledge": ["濡脉", "滑脉", "数脉"]}
+{"disease": "肾寒证", "knowledge": ["沉脉"]}
+{"disease": "胃热证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "肺经虚热证", "knowledge": ["虚脉", "数脉", "细脉"]}
+{"disease": "肺热熏鼻证", "knowledge": ["数脉", "实脉"]}
+{"disease": "津液亏虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "胆虚证", "knowledge": ["细脉", "弱脉", "虚脉"]}
+{"disease": "肺燥证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肝血虚证", "knowledge": ["细脉", "虚脉"]}
+{"disease": "肺实证", "knowledge": ["实脉", "弦脉"]}
+{"disease": "肺气上逆证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "大肠湿热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "肺郁水停证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "血热肠燥证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肾虚肠脱证", "knowledge": ["弱脉"]}
+{"disease": "胃气衰败证", "knowledge": ["细脉", "浮脉", "散脉", "弦脉"]}
+{"disease": "肾虚滑脱证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "肾气不充证", "knowledge": ["虚脉"]}
+{"disease": "肝阴不足证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "肾虚毒蕴证", "knowledge": ["沉脉", "细脉", "虚脉"]}
+{"disease": "肺经郁火证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肾阴不足证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肾虚骨弱证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "肾虚证", "knowledge": ["虚脉", "细脉", "弱脉"]}
+{"disease": "肾气虚水泛证", "knowledge": ["弱脉"]}
+{"disease": "膀胱湿热气滞证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "胃证类", "knowledge": ["滑脉", "弦脉", "紧脉", "数脉"]}
+{"disease": "肾阳虚衰证", "knowledge": ["沉脉", "迟脉", "细脉", "弱脉"]}
+{"disease": "脓毒蕴肾证", "knowledge": ["滑脉"]}
+{"disease": "肾虚髓亏证", "knowledge": ["虚脉", "弱脉"]}
+{"disease": "肾虚髓热证", "knowledge": ["沉脉", "细脉", "数脉"]}
+{"disease": "肠道瘀滞证", "knowledge": ["涩脉", "弦脉"]}
+{"disease": "心肺阴虚血瘀证", "knowledge": ["细脉", "涩脉", "数脉"]}
+{"disease": "心肺郁热证", "knowledge": ["数脉", "实脉"]}
+{"disease": "肾虚毒聚犯耳证", "knowledge": ["沉脉", "弦脉", "弱脉"]}
+{"disease": "肾元亏虚证", "knowledge": ["虚脉", "弱脉"]}
+{"disease": "肾虚寒凝证", "knowledge": ["沉脉", "迟脉", "虚脉"]}
+{"disease": "心虚胆怯证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肺燥郁热证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肾脏风毒证", "knowledge": ["沉脉", "弦脉", "紧脉"]}
+{"disease": "肾不纳气证", "knowledge": ["虚脉", "细脉", "沉脉"]}
+{"disease": "肾阴虚火旺证", "knowledge": ["细脉", "数脉"]}
+{"disease": "心脾气虚证", "knowledge": ["弱脉", "缓脉"]}
+{"disease": "肾热证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "肾虚毒泛证", "knowledge": ["虚脉", "微脉"]}
+{"disease": "肾虚血瘀证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "肾经证", "knowledge": []}
+{"disease": "心肾阴虚证", "knowledge": ["细脉", "数脉", "虚脉"]}
+{"disease": "肝胆气虚证", "knowledge": ["弱脉"]}
+{"disease": "肝火犯头证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "膀胱证类", "knowledge": []}
+{"disease": "肝胆风火攻目证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肝脏兼证类", "knowledge": ["弦脉", "滑脉", "细脉"]}
+{"disease": "心胆气虚证", "knowledge": ["弦脉", "细脉", "促脉"]}
+{"disease": "脾虚寒湿证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "肝胆火炽证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "心肺气阴两虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "肝胆湿热瘀滞证", "knowledge": ["弦脉", "涩脉", "数脉"]}
+{"disease": "膀胱实证", "knowledge": ["实脉"]}
+{"disease": "心脾血虚证", "knowledge": ["细脉", "结脉", "代脉"]}
+{"disease": "肝胆郁热证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肺热气壅证", "knowledge": ["数脉"]}
+{"disease": "肝脾湿火证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "脾经血燥证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肝气犯胃证", "knowledge": ["弦脉"]}
+{"disease": "胃气虚血瘀证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "肝胃阴虚血瘀证", "knowledge": ["弦脉", "细脉", "涩脉"]}
+{"disease": "心肾不交证", "knowledge": ["细脉", "数脉"]}
+{"disease": "阳虚气滞证", "knowledge": ["沉脉", "迟脉"]}
+{"disease": "脾胃不和证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "阴津亏虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肝胃气滞证", "knowledge": ["弦脉"]}
+{"disease": "肝胃不和证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "肝胃郁热证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肝胃气虚血瘀证", "knowledge": ["弦脉", "涩脉", "虚脉"]}
+{"disease": "脾胃兼证", "knowledge": ["滑脉", "缓脉"]}
+{"disease": "肝胃两虚证", "knowledge": ["细脉", "弱脉", "弦脉"]}
+{"disease": "肝肾气逆证", "knowledge": ["弦脉", "紧脉", "促脉"]}
+{"disease": "膀胱湿热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "脾胃气阴两虚证", "knowledge": ["缓脉", "细脉"]}
+{"disease": "肝肾两虚证", "knowledge": ["沉脉", "弱脉", "细脉", "弦脉"]}
+{"disease": "胃肠气滞证", "knowledge": ["弦脉"]}
+{"disease": "肝郁肾虚证", "knowledge": ["沉脉", "细脉", "弦脉", "迟脉"]}
+{"disease": "胃热灼阴证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "脾胃阴虚证", "knowledge": ["缓脉", "细脉", "数脉"]}
+{"disease": "心脾火毒证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肝胃热盛证", "knowledge": ["弦脉", "数脉", "实脉"]}
+{"disease": "肠胃湿热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "肝脾兼证", "knowledge": ["弦脉", "缓脉", "弱脉"]}
+{"disease": "肝胃阴虚证", "knowledge": ["细脉", "弦脉", "数脉"]}
+{"disease": "脾肾虚衰证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "脾胃火毒犯唇证", "knowledge": ["数脉"]}
+{"disease": "胃气滞血瘀证", "knowledge": ["沉脉", "细脉", "涩脉"]}
+{"disease": "脾胃伏热犯目证", "knowledge": ["数脉"]}
+{"disease": "肺热移肠证", "knowledge": ["滑脉", "数脉", "实脉"]}
+{"disease": "肝肾亏虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "胃肠瘀滞证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "肺肾阳虚证", "knowledge": ["弱脉"]}
+{"disease": "脾肾阳虚证", "knowledge": ["迟脉", "弱脉"]}
+{"disease": "肺胃燥热证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肝肾阴虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "脾肾阳虚水停证", "knowledge": ["迟脉", "缓脉", "细脉"]}
+{"disease": "胃肠兼证", "knowledge": ["滑脉", "弦脉", "沉脉"]}
+{"disease": "膀胱蕴热证", "knowledge": ["数脉", "实脉"]}
+{"disease": "肺胃火热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "心脾湿热犯目证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "肺热兼夹证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "心肺兼证", "knowledge": []}
+{"disease": "肺脾湿热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "肾阴阳两虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "乳络壅阻证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "风轮热毒证", "knowledge": ["数脉"]}
+{"disease": "肉轮血虚证", "knowledge": ["细脉"]}
+{"disease": "气轮阴虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "相火炽盛证", "knowledge": ["弦脉", "细脉", "数脉"]}
+{"disease": "肺脾兼证", "knowledge": []}
+{"disease": "心肝气虚血瘀证", "knowledge": ["细脉", "涩脉", "虚脉"]}
+{"disease": "脾肺兼证", "knowledge": ["虚脉", "细脉", "滑脉"]}
+{"disease": "肺肾兼证", "knowledge": ["虚脉", "细脉"]}
+{"disease": "血瘀齿龈证", "knowledge": ["涩脉"]}
+{"disease": "肉轮热毒证", "knowledge": ["数脉"]}
+{"disease": "水轮实热证", "knowledge": ["数脉"]}
+{"disease": "水轮血脉痹阻证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "风轮湿热证", "knowledge": ["濡脉", "数脉", "弦脉"]}
+{"disease": "风轮阴虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肝肾阴虚阳亢证", "knowledge": ["弦脉", "细脉", "数脉"]}
+{"disease": "心肺阳虚证", "knowledge": ["弱脉", "微脉"]}
+{"disease": "相火上炎证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肉轮瘀热证", "knowledge": ["涩脉", "数脉"]}
+{"disease": "水轮痰火证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "血虚齿龈失养证", "knowledge": ["细脉"]}
+{"disease": "肉轮湿热证", "knowledge": ["濡脉", "数脉", "滑脉"]}
+{"disease": "水轮精亏络痹证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "火毒犯龈证", "knowledge": ["数脉"]}
+{"disease": "胞宫痰湿阻滞证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "胃肠积热证", "knowledge": ["滑脉", "数脉", "沉脉", "实脉"]}
+{"disease": "中焦湿热证", "knowledge": ["濡脉", "数脉", "滑脉"]}
+{"disease": "水轮气虚血亏证", "knowledge": ["弱脉"]}
+{"disease": "水轮阴虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "瘀阻声带证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "手少阴心经证", "knowledge": ["细脉", "数脉", "滑脉"]}
+{"disease": "口唇舌证类", "knowledge": []}
+{"disease": "水轮水湿停聚证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "肾水凌心证", "knowledge": ["细脉", "数脉", "沉脉", "弦脉"]}
+{"disease": "带脉证", "knowledge": []}
+{"disease": "足太阴脾经证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "湿热蒸鼻证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "足厥阴肝经证", "knowledge": ["弦脉", "滑脉", "紧脉"]}
+{"disease": "肺胃阴伤证", "knowledge": ["细脉", "数脉"]}
+{"disease": "湿热蒸口证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "督脉虚损证", "knowledge": ["沉脉", "细脉", "弱脉", "弦脉"]}
+{"disease": "心脾两虚证", "knowledge": ["弱脉", "细脉"]}
+{"disease": "经脉空虚证", "knowledge": ["细脉"]}
+{"disease": "手太阴肺经证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "气虚齿动证", "knowledge": ["弱脉"]}
+{"disease": "水轮证", "knowledge": ["滑脉", "数脉", "涩脉"]}
+{"disease": "胃火燔龈证", "knowledge": ["数脉"]}
+{"disease": "络脉不和证", "knowledge": ["涩脉", "弦脉"]}
+{"disease": "太阳中风证", "knowledge": ["浮脉", "缓脉"]}
+{"disease": "络伤便血证", "knowledge": ["弦脉"]}
+{"disease": "冲任虚寒证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "厥阴中风证", "knowledge": ["微脉"]}
+{"disease": "太阳伤寒证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "奇经证", "knowledge": []}
+{"disease": "督脉邪实证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "风轮风热证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "络脉瘀阻证", "knowledge": ["细脉", "涩脉", "弦脉"]}
+{"disease": "邪在少阳证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肉轮痰湿证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "手太阳小肠经证", "knowledge": ["沉脉", "紧脉", "弦脉"]}
+{"disease": "血热动风证", "knowledge": ["细脉", "数脉"]}
+{"disease": "太阳痞证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "窍络被蒙证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "少阴头痛证", "knowledge": ["迟脉", "沉脉", "细脉"]}
+{"disease": "气血两燔证", "knowledge": ["数脉"]}
+{"disease": "肝胃兼证", "knowledge": []}
+{"disease": "冲脉虚损证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "血瘀证", "knowledge": ["涩脉"]}
+{"disease": "中焦寒湿证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "厥阴寒证", "knowledge": ["细脉", "微脉"]}
+{"disease": "肾虚兼夹证", "knowledge": ["沉脉", "弱脉", "涩脉", "细脉"]}
+{"disease": "乳晕部漏证", "knowledge": ["沉脉", "细脉", "数脉"]}
+{"disease": "太阳经证", "knowledge": ["浮脉", "缓脉", "紧脉"]}
+{"disease": "少阴寒化证", "knowledge": ["沉脉", "迟脉", "微脉", "细脉"]}
+{"disease": "邪入少阳证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "阳明经证", "knowledge": ["洪脉"]}
+{"disease": "冲任瘀阻证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "上焦湿热证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "八脉兼证", "knowledge": ["浮脉", "沉脉", "迟脉", "数脉", "滑脉", "涩脉", "虚脉", "实脉"]}
+{"disease": "肝肺兼证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "蹻脉证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "太阴寒湿证", "knowledge": ["濡脉", "缓脉"]}
+{"disease": "络气不和证", "knowledge": ["弦脉"]}
+{"disease": "痰湿凝阻咽喉证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "肺大肠兼证", "knowledge": ["滑脉", "涩脉", "弦脉"]}
+{"disease": "经脉不和证", "knowledge": []}
+{"disease": "湿热蒸舌证", "knowledge": ["濡脉", "数脉"]}
+{"disease": "胞宫湿热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "胞宫瘀阻证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "太阴头痛证", "knowledge": ["沉脉", "缓脉", "迟脉"]}
+{"disease": "维脉证", "knowledge": []}
+{"disease": "下焦湿热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "精室湿热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "阴维脉证", "knowledge": ["沉脉", "实脉", "滑脉"]}
+{"disease": "督脉证", "knowledge": ["沉脉", "细脉", "弱脉", "缓脉"]}
+{"disease": "冲脉气逆证", "knowledge": ["沉脉", "弦脉", "紧脉"]}
+{"disease": "下焦虚冷证", "knowledge": ["沉脉", "细脉", "迟脉"]}
+{"disease": "任脉证", "knowledge": ["沉脉", "细脉", "缓脉"]}
+{"disease": "蹻脉空虚证", "knowledge": ["虚脉"]}
+{"disease": "风寒犯头证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "风热外袭证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "络脉破损证", "knowledge": ["沉脉", "涩脉", "弦脉"]}
+{"disease": "火毒困结证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "虚火灼口证", "knowledge": ["细脉", "数脉"]}
+{"disease": "热伏冲任证", "knowledge": ["弦脉", "数脉", "细脉"]}
+{"disease": "邪在血分证", "knowledge": ["数脉", "细脉"]}
+{"disease": "阴虚湿阻证", "knowledge": ["细脉", "滑脉"]}
+{"disease": "伤食兼夹证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "邪犯胸肺证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "表寒里饮证", "knowledge": ["紧脉", "滑脉"]}
+{"disease": "寒滞胃肠证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "邪犯肺脾证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "湿重于热证", "knowledge": ["滑脉", "濡脉", "数脉"]}
+{"disease": "风湿热毒证", "knowledge": ["浮脉", "滑脉", "数脉"]}
+{"disease": "风热化火证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "风热兼夹证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "疠陷心肝证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "热入营血证", "knowledge": ["细脉", "数脉"]}
+{"disease": "风阳内动证", "knowledge": ["洪脉", "数脉", "弦脉", "滑脉"]}
+{"disease": "风火证", "knowledge": ["数脉", "滑脉"]}
+{"disease": "湿热毒结证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "寒湿化热证", "knowledge": ["滑脉", "数脉", "濡脉"]}
+{"disease": "血虚亏损证", "knowledge": ["细脉", "沉脉"]}
+{"disease": "瘀阻胸胁证", "knowledge": ["沉脉", "涩脉", "细脉"]}
+{"disease": "瘀阻清窍证", "knowledge": ["弦脉", "细脉", "涩脉"]}
+{"disease": "寒邪凝滞证", "knowledge": ["沉脉", "迟脉", "弦脉", "紧脉"]}
+{"disease": "阴毒凝结证", "knowledge": ["弦脉", "细脉", "涩脉"]}
+{"disease": "血热扰神证", "knowledge": ["细脉", "数脉"]}
+{"disease": "痰阻经络证", "knowledge": ["弦脉", "滑脉", "沉脉"]}
+{"disease": "火热毒邪淤肝证", "knowledge": ["弦脉", "数脉", "滑脉"]}
+{"disease": "肝火上炎证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "心气滞血瘀证", "knowledge": ["涩脉", "细脉"]}
+{"disease": "热伤肺络证", "knowledge": ["滑脉", "数脉", "弦脉"]}
+{"disease": "湿浊内闭证", "knowledge": ["沉脉", "细脉", "迟脉"]}
+{"disease": "肝热血瘀证", "knowledge": ["细脉", "涩脉", "数脉"]}
+{"disease": "湿浊壅滞证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "郁火伤阴证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肝郁化火证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肺气盛实证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "肾虚积冷证", "knowledge": ["沉脉", "迟脉", "弦脉", "细脉"]}
+{"disease": "脾虚失运证", "knowledge": ["虚脉", "缓脉", "濡脉", "细脉"]}
+{"disease": "肉轮风热证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "气轮湿热证", "knowledge": ["濡脉", "数脉", "滑脉"]}
+{"disease": "湿热蕴毒证", "knowledge": ["滑脉", "数脉", "濡脉"]}
+{"disease": "营血热盛证", "knowledge": ["细脉", "数脉"]}
+{"disease": "风湿化热证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "火毒炽盛证", "knowledge": ["洪脉", "数脉", "弦脉", "滑脉"]}
+{"disease": "肝虚胆寒证", "knowledge": ["细脉", "弦脉", "浮脉", "紧脉"]}
+{"disease": "脾肾气虚水停证", "knowledge": ["弱脉", "迟脉"]}
+{"disease": "外燥袭表证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "感伤健眼证", "knowledge": ["弦脉", "数脉", "细脉"]}
+{"disease": "水毒凌心犯肺证", "knowledge": ["沉脉", "细脉", "结脉", "代脉"]}
+{"disease": "水轮火邪伤络证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "寒饮停肺证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "毒邪流窜证", "knowledge": ["弦脉", "紧脉", "滑脉"]}
+{"disease": "热犯肺胃证", "knowledge": ["洪脉", "数脉", "沉脉", "实脉"]}
+{"disease": "脓毒犯脏证", "knowledge": ["滑脉", "数脉", "洪脉"]}
+{"disease": "阴虚热郁证", "knowledge": ["弦脉", "细脉", "数脉"]}
+{"disease": "肾阴耗损证", "knowledge": ["虚脉", "细脉", "数脉"]}
+{"disease": "气郁化火证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "寒邪犯胃证", "knowledge": ["弦脉", "紧脉", "迟脉"]}
+{"disease": "火毒内陷证", "knowledge": ["沉脉", "数脉"]}
+{"disease": "胃热滞脾证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "水气上凌证", "knowledge": ["沉脉", "迟脉", "弦脉", "滑脉"]}
+{"disease": "阳虚感冒证", "knowledge": ["沉脉", "迟脉", "微脉", "细脉"]}
+{"disease": "精室痰凝证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "足少阳胆经证", "knowledge": []}
+{"disease": "肝经郁热证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "饮邪上犯证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "瘀滞肌肤证", "knowledge": ["细脉", "涩脉"]}
+{"disease": "火毒内闭证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "痧毒闭肺证", "knowledge": ["滑脉", "数脉", "细脉"]}
+{"disease": "痰湿蒙蔽心神证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "痰湿内蕴证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "阴虚热毒证", "knowledge": ["细脉", "数脉", "虚脉"]}
+{"disease": "阴寒凝滞证", "knowledge": ["沉脉", "迟脉", "紧脉"]}
+{"disease": "饮邪客肺证", "knowledge": ["沉脉", "弦脉", "滑脉"]}
+{"disease": "肝郁血虚证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "肝郁痰火证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "血瘀成痈证", "knowledge": ["弦脉", "紧脉", "数脉"]}
+{"disease": "脾经风热证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "肾虚寒痰证", "knowledge": ["沉脉", "迟脉", "弦脉", "滑脉"]}
+{"disease": "肾脏实热证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "大肠寒结证", "knowledge": ["沉脉", "弦脉", "迟脉"]}
+{"disease": "痰热蕴结证", "knowledge": ["弦脉", "滑脉", "数脉", "洪脉"]}
+{"disease": "肝热气滞证", "knowledge": ["弦脉", "数脉", "滑脉"]}
+{"disease": "血燥生风证", "knowledge": ["细脉", "弦脉", "弱脉"]}
+{"disease": "心中寒证", "knowledge": ["沉脉", "迟脉", "紧脉"]}
+{"disease": "阴虚阳亢证", "knowledge": ["细脉", "数脉", "弦脉"]}
+{"disease": "脾虚虫积证", "knowledge": ["缓脉", "细脉", "弦脉", "紧脉"]}
+{"disease": "惊恐伤肾证", "knowledge": ["沉脉", "伏脉", "疾脉"]}
+{"disease": "肝火犯肺证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "心肝火旺证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "胃阴虚气滞证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "肝热脾虚证", "knowledge": ["弦脉", "数脉", "滑脉"]}
+{"disease": "心肾火热证", "knowledge": ["洪脉", "数脉", "滑脉"]}
+{"disease": "肝肺热盛证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "膀胱气滞证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "肝火燔耳证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "表热证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "少腹血瘀证", "knowledge": ["细脉", "弦脉"]}
+{"disease": "表热里寒证", "knowledge": ["浮脉", "缓脉"]}
+{"disease": "胃热气滞证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "痧毒上攻证", "knowledge": ["浮脉", "滑脉"]}
+{"disease": "表里实寒证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "风寒袭表证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "气营两燔证", "knowledge": ["洪脉", "细脉"]}
+{"disease": "正虚瘀结证", "knowledge": ["细脉", "弦脉"]}
+{"disease": "风湿化火证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "风热犯卫证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "风邪犯目证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "邪在气营证", "knowledge": ["洪脉", "细脉"]}
+{"disease": "风火热毒证", "knowledge": ["洪脉", "数脉"]}
+{"disease": "痰湿蕴肤证", "knowledge": ["弦脉", "濡脉"]}
+{"disease": "真热假寒证", "knowledge": ["弦脉", "数脉", "沉脉", "细脉"]}
+{"disease": "风邪中腑证", "knowledge": ["浮脉", "洪脉"]}
+{"disease": "表里实热证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "风邪犯舌证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "风热邪毒证", "knowledge": ["浮脉", "滑脉"]}
+{"disease": "风热阻络证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "风温袭肺证", "knowledge": ["浮脉", "数脉", "滑脉"]}
+{"disease": "热郁胸膈证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "肝经风热犯目证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "痰饮留膈证", "knowledge": ["沉脉", "滑脉"]}
+{"disease": "风热袭络证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "邪留阴分证", "knowledge": ["沉脉", "数脉"]}
+{"disease": "火毒内蕴证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "痰结毒聚证", "knowledge": ["沉脉", "滑脉"]}
+{"disease": "风热俱盛证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "风湿挟毒证", "knowledge": ["浮脉", "滑脉"]}
+{"disease": "风热犯心证", "knowledge": ["浮脉", "数脉", "促脉", "结脉", "代脉"]}
+{"disease": "风热犯肺证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "痰毒瘀结证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "凉燥证", "knowledge": []}
+{"disease": "风热闭肺证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "暑犯肺卫证", "knowledge": ["浮脉", "洪脉"]}
+{"disease": "湿阻气滞证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "寒饮内停证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "热重于风证", "knowledge": ["浮脉", "数脉", "弦脉"]}
+{"disease": "风热犯耳证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "风毒入络证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "风热乘脾证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "温燥袭肺证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "风痰入络证", "knowledge": ["弦脉", "滑脉", "浮脉"]}
+{"disease": "风热中络证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "湿热下注证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "暑热内郁证", "knowledge": ["洪脉", "弦脉"]}
+{"disease": "风毒蕴肤证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "风热化燥证", "knowledge": ["浮脉", "细脉"]}
+{"disease": "火毒闭肺证", "knowledge": ["洪脉", "细脉"]}
+{"disease": "寒邪犯表证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "胎毒蕴肤证", "knowledge": ["浮脉", "滑脉"]}
+{"disease": "暑湿内伏证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "燥气化火证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "湿热毒聚证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "风寒闭肺证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "风水泛滥证", "knowledge": ["浮脉", "沉脉"]}
+{"disease": "卫气虚证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "风痰火亢证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "寒邪犯肺证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "痰湿痹阻证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "痰浊壅肺证", "knowledge": ["沉脉", "濡脉"]}
+{"disease": "痰湿瘀结证", "knowledge": ["弦脉", "滑脉", "细脉", "濡脉"]}
+{"disease": "痰饮内停证", "knowledge": ["滑脉", "濡脉"]}
+{"disease": "风火犯目证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "疹毒内陷厥阴证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "痰瘀痹阻证", "knowledge": ["沉脉", "弦脉", "细脉", "涩脉"]}
+{"disease": "寒盛痹痛证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "寒湿痹阻证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "瘀滞筋骨证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "风火上犯证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "伤酒发热证", "knowledge": ["沉脉", "数脉"]}
+{"disease": "宿食伤脾证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "痰浊闭肺证", "knowledge": ["弦脉", "沉脉"]}
+{"disease": "气郁伤肺证", "knowledge": ["沉脉", "弦脉", "紧脉"]}
+{"disease": "寒痰阻肺证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "痰浊瘀闭证", "knowledge": ["沉脉", "滑脉", "濡脉", "涩脉"]}
+{"disease": "血热风盛证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "寒饮射肺证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "暑伤津气证", "knowledge": ["细脉", "弱脉"]}
+{"disease": "暑湿热郁证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "邪窜经络证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "湿盛着痹证", "knowledge": ["弦脉", "滑脉", "濡脉"]}
+{"disease": "风热犯目证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "阴虚动风证", "knowledge": ["细脉", "弦脉"]}
+{"disease": "食浊阻滞证", "knowledge": ["弦脉", "滑脉", "沉脉", "细脉"]}
+{"disease": "浊毒闭神证", "knowledge": ["沉脉", "伏脉"]}
+{"disease": "痰气阻膈证", "knowledge": ["沉脉", "细脉", "弦脉", "滑脉"]}
+{"disease": "瘀血阻膈证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "肝火湿热证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "风热侵咽证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "湿热蕴胃证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "瘀阻精室证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "水气射肺证", "knowledge": ["沉脉", "涩脉"]}
+{"disease": "胃热熏蒸证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "湿热壅盛证", "knowledge": ["沉脉", "数脉"]}
+{"disease": "风痰瘀痹脉络证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "邪热内陷证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肺热炽盛证", "knowledge": ["滑脉", "数脉"]}
+{"disease": "胃寒痰逆证", "knowledge": ["迟脉", "弦脉"]}
+{"disease": "胃燥血虚证", "knowledge": ["细脉", "沉脉"]}
+{"disease": "热实结胸证", "knowledge": ["弦脉", "沉脉"]}
+{"disease": "肝经风热证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "津伤化燥证", "knowledge": ["弦脉", "细脉", "滑脉", "数脉"]}
+{"disease": "肝胃寒饮证", "knowledge": ["沉脉", "迟脉"]}
+{"disease": "食滞胃脘证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "热入肺卫证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "凉燥袭肺证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "肝胆湿热上蒸证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "胃寒肠热证", "knowledge": ["弦脉", "紧脉"]}
+{"disease": "肺肾两虚证", "knowledge": ["沉脉", "数脉"]}
+{"disease": "营热闭神证", "knowledge": ["细脉", "滑脉"]}
+{"disease": "热毒攻目证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "痰饮阻肺证", "knowledge": ["浮脉", "滑脉", "虚脉"]}
+{"disease": "温毒内闭证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "毒壅气分证", "knowledge": ["洪脉", "弦脉"]}
+{"disease": "精室瘀阻证", "knowledge": ["沉脉", "涩脉"]}
+{"disease": "暑热扰心证", "knowledge": ["沉脉", "虚脉"]}
+{"disease": "风寒痹阻证", "knowledge": ["弦脉", "紧脉", "缓脉"]}
+{"disease": "肺肝风热犯目证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "风寒中络证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "湿热上蒸证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "肝脾湿热证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "湿毒侵淫证", "knowledge": ["浮脉", "滑脉"]}
+{"disease": "余毒凝滞证", "knowledge": ["细脉", "数脉"]}
+{"disease": "痰热内扰证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "小肠气滞证", "knowledge": ["沉脉", "弦脉", "紧脉"]}
+{"disease": "湿热蕴伏证", "knowledge": ["濡脉", "滑脉"]}
+{"disease": "热壅肺窍证", "knowledge": ["浮脉", "滑脉"]}
+{"disease": "风热感冒证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "邪热传里证", "knowledge": ["紧脉", "弦脉"]}
+{"disease": "湿毒化火证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "风邪入中证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "血热壅滞证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "瘀阻胞脉证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "热毒壅结证", "knowledge": ["数脉", "弦脉"]}
+{"disease": "痰迷心窍证", "knowledge": ["弦脉", "沉脉"]}
+{"disease": "邪袭卫表证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "血热伤络证", "knowledge": ["数脉", "弦脉"]}
+{"disease": "肺经风热证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "阴虚水毒证", "knowledge": ["沉脉", "数脉"]}
+{"disease": "肝肺风热证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "肝郁脾虚证", "knowledge": ["弦脉", "缓脉"]}
+{"disease": "肺阳虚证", "knowledge": ["沉脉", "缓脉"]}
+{"disease": "肝胃虚寒证", "knowledge": ["沉脉", "迟脉"]}
+{"disease": "肝胃气虚证", "knowledge": ["弦脉", "弱脉"]}
+{"disease": "精室瘀浊证", "knowledge": ["弦脉", "沉脉"]}
+{"disease": "肝胃气滞血瘀证", "knowledge": ["沉脉", "涩脉"]}
+{"disease": "少阳头痛证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "肺热失宣证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "火毒犯阴证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "乳房部漏证", "knowledge": ["沉脉", "数脉"]}
+{"disease": "饮溢四肢证", "knowledge": ["浮脉", "滑脉"]}
+{"disease": "肠胃实热证", "knowledge": ["数脉", "沉脉"]}
+{"disease": "疫毒发黄证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肝脾两虚证", "knowledge": ["弦脉", "细脉", "缓脉"]}
+{"disease": "火陷证", "knowledge": ["弦脉", "沉脉"]}
+{"disease": "痰火内扰证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "疫毒熏蒸证", "knowledge": ["浮脉", "滑脉"]}
+{"disease": "虫毒湿热结肤证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "痰瘀化热证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "痰湿犯腰证", "knowledge": ["沉脉", "滑脉"]}
+{"disease": "痰火郁结证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "痰瘀互结证", "knowledge": ["弦脉", "滑脉", "涩脉"]}
+{"disease": "瘀阻肠络证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "痰瘀阻肺证", "knowledge": ["弦脉", "滑脉", "涩脉"]}
+{"disease": "气机闭塞证", "knowledge": ["沉脉", "弦脉", "伏脉"]}
+{"disease": "瘀阻胃络证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "瘀阻脑窍证", "knowledge": ["弦脉", "沉脉"]}
+{"disease": "痰瘀阻络证", "knowledge": ["弦脉", "滑脉", "结脉", "代脉"]}
+{"disease": "气滞痰瘀证", "knowledge": ["弦脉", "涩脉"]}
+{"disease": "肺肝风热证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "湿毒蕴肤证", "knowledge": ["滑脉", "浮脉"]}
+{"disease": "血虚肝旺证", "knowledge": ["细脉", "弦脉"]}
+{"disease": "风邪犯肺证", "knowledge": ["浮脉"]}
+{"disease": "阴寒凝聚证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "气结血瘀证", "knowledge": ["细脉", "沉脉"]}
+{"disease": "表虚证", "knowledge": ["浮脉", "细脉"]}
+{"disease": "肝阳暴亢证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "阳毒证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "瘀血痹阻证", "knowledge": ["浮脉", "细脉"]}
+{"disease": "热郁成痈证", "knowledge": ["弦脉", "洪脉"]}
+{"disease": "肝中寒证", "knowledge": ["沉脉", "紧脉", "弦脉", "迟脉"]}
+{"disease": "胃热血瘀证", "knowledge": ["弦脉", "滑脉", "数脉"]}
+{"disease": "肝气郁结证", "knowledge": ["弦脉"]}
+{"disease": "瘀阻膀胱证", "knowledge": ["沉脉", "弦脉", "细脉", "涩脉"]}
+{"disease": "阳明腑实证", "knowledge": ["沉脉", "实脉"]}
+{"disease": "胃气不和证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "肺阳虚衰证", "knowledge": ["沉脉", "迟脉"]}
+{"disease": "肺经热盛证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "阳虚水泛证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "惊恐痉厥证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "肺热饮停证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "膀胱停水证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "邪热内郁证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "膀胱气闭证", "knowledge": ["沉脉", "弦脉", "紧脉"]}
+{"disease": "胃热脾虚证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "肝郁湿热证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "真寒假热证", "knowledge": ["浮脉", "沉脉"]}
+{"disease": "肺胃风热证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "风热动风证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "邪热未清证", "knowledge": ["细脉", "虚脉"]}
+{"disease": "阳维脉证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "毒窜经络证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "胃热肠寒证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "肝胆湿热证", "knowledge": ["滑脉", "濡脉", "数脉"]}
+{"disease": "太阳结胸证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "风寒湿痹阻证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "君相火旺证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "邪郁少阳证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "风热痰毒证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "太阳少阴两感证", "knowledge": ["浮脉", "沉脉"]}
+{"disease": "太阳头痛证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "热伏营分证", "knowledge": ["浮脉", "洪脉", "数脉", "弦脉", "滑脉"]}
+{"disease": "肺胃蕴热证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "上焦温热证", "knowledge": ["浮脉", "细脉"]}
+{"disease": "心热胆虚证", "knowledge": ["弦脉", "促脉"]}
+{"disease": "心肝血瘀证", "knowledge": ["涩脉", "弦脉"]}
+{"disease": "肝胆火盛犯耳证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "胸络不和证", "knowledge": ["细脉", "弦脉"]}
+{"disease": "肠道寒湿证", "knowledge": ["弦脉", "缓脉"]}
+{"disease": "火毒陷营证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "瘀痰化热证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "瘀血犯腰证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "痰湿化热证", "knowledge": ["滑脉", "数脉", "弦脉"]}
+{"disease": "气滞湿阻证", "knowledge": ["弦脉", "滑脉", "濡脉", "缓脉"]}
+{"disease": "食积腹痛证", "knowledge": ["弦脉", "沉脉"]}
+{"disease": "胆热痰扰证", "knowledge": ["弦脉", "数脉"]}
+{"disease": "脾虚食积证", "knowledge": ["虚脉", "弦脉"]}
+{"disease": "脾肾阳衰证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "肝阴虚证", "knowledge": ["弦脉", "细脉", "数脉"]}
+{"disease": "血瘀痰滞证", "knowledge": ["弦脉", "滑脉", "涩脉"]}
+{"disease": "气血瘀积证", "knowledge": ["弦脉", "滑脉", "细脉", "涩脉"]}
+{"disease": "胃肠积寒证", "knowledge": ["沉脉", "弦脉", "紧脉"]}
+{"disease": "胞宫寒凝证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "肝脾气阴两虚证", "knowledge": ["弦脉", "细脉", "弱脉"]}
+{"disease": "风寒外袭证", "knowledge": ["浮脉", "紧脉", "弦脉"]}
+{"disease": "风热痰凝证", "knowledge": ["浮脉", "滑脉"]}
+{"disease": "风寒袭肺证", "knowledge": ["浮脉", "浮脉"]}
+{"disease": "阳暑证", "knowledge": ["浮脉", "洪脉"]}
+{"disease": "痰浊闭阻证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "气滞少腹证", "knowledge": ["沉脉", "弦脉"]}
+{"disease": "风寒犯肺证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "寒湿凝滞证", "knowledge": ["弦脉", "沉脉"]}
+{"disease": "风邪袭络证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "热毒炽盛证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "心脾风热证", "knowledge": ["浮脉", "细脉"]}
+{"disease": "上焦燥热证", "knowledge": ["浮脉", "数脉", "细脉", "涩脉"]}
+{"disease": "肺阳不足证", "knowledge": ["缓脉", "弦脉"]}
+{"disease": "卫气同病证", "knowledge": ["浮脉", "洪脉"]}
+{"disease": "肺中寒证", "knowledge": ["浮脉", "紧脉"]}
+{"disease": "风湿热痹证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "火毒迫血证", "knowledge": ["洪脉", "数脉", "细脉"]}
+{"disease": "营分热盛证", "knowledge": ["细脉", "滑脉"]}
+{"disease": "痰浊瘀阻证", "knowledge": ["弦脉", "濡脉"]}
+{"disease": "风水相搏证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "卫分证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "肺燥肠热证", "knowledge": ["沉脉", "细脉"]}
+{"disease": "血瘀肉腐证", "knowledge": ["弦脉", "滑脉", "涩脉", "数脉"]}
+{"disease": "胆气虚热证", "knowledge": ["虚脉", "弦脉", "细脉", "数脉"]}
+{"disease": "热炽腑实证", "knowledge": ["洪脉", "数脉", "弦脉", "滑脉"]}
+{"disease": "卫营同病证", "knowledge": ["浮脉", "细脉", "数脉"]}
+{"disease": "血热风燥证", "knowledge": ["弦脉", "数脉", "细脉"]}
+{"disease": "厥阴头痛证", "knowledge": ["浮脉", "弦脉", "迟脉"]}
+{"disease": "肺热阴虚证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肝热阴虚证", "knowledge": ["细脉", "弦脉", "数脉"]}
+{"disease": "湿浊热毒入营血证", "knowledge": ["洪脉", "弦脉"]}
+{"disease": "气轮风热证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "风热犯头证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "火毒袭表证", "knowledge": ["浮脉", "数脉"]}
+{"disease": "血热动血证", "knowledge": ["细脉", "数脉"]}
+{"disease": "湿热蒙心证", "knowledge": ["细脉", "数脉"]}
+{"disease": "酒毒伤肝证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "邪犯肝脾证", "knowledge": ["弦脉", "滑脉"]}
+{"disease": "火毒蕴肤证", "knowledge": ["浮脉", "滑脉"]}
+{"disease": "风热痹阻证", "knowledge": ["浮脉", "弦脉"]}
+{"disease": "痰浊痹阻证", "knowledge": ["缓脉", "弦脉"]}
+{"disease": "胃气阴两虚证", "knowledge": ["细脉"]}
+{"disease": "心热阴虚证", "knowledge": ["细脉", "数脉", "弦脉"]}
+{"disease": "湿热蕴结证", "knowledge": ["滑脉", "数脉", "弦脉"]}
+{"disease": "痰浊阻滞证", "knowledge": ["滑脉", "弦脉"]}
+{"disease": "寒湿犯表证", "knowledge": ["浮脉", "弦脉", "紧脉"]}
+{"disease": "阳虚饮停证", "knowledge": ["弦脉"]}
+{"disease": "肝不藏血证", "knowledge": ["弦脉", "细脉"]}
+{"disease": "邪恋阴伤证", "knowledge": ["细脉", "数脉"]}
+{"disease": "肝气犯肺证", "knowledge": ["弦脉", "数脉"]}

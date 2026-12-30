@@ -1,0 +1,36 @@
+# ruff 规则集：以「能发现真实缺陷」为取舍标准，不做无意义的重排。
+line-length = 100
+target-version = "py311"
+src = ["app", "tests"]
+
+[lint]
+select = [
+    "F",     # pyflakes：未使用导入 / 未定义名
+    "E",     # pycodestyle 错误
+    "W",     # pycodestyle 警告
+    "I",     # isort
+    "UP",    # pyupgrade
+    "B",     # bugbear：可变默认值、循环变量捕获等
+    "SIM",   # 可简化写法
+    "RUF",   # ruff 自有规则
+    "C4",    # 推导式简化
+    "PERF",  # 性能反模式
+    "N",     # pep8-naming
+]
+
+ignore = [
+    "E501",   # 行长由 formatter 控制
+    "N806",   # 局部常量名大小写
+    "N812",   # 第三方模块别名（rapidfuzz 的分支导入）
+    "RUF012", # 类属性可变默认值（frozen dataclass 场景不适用）
+    "RUF001", # 中文全角标点出现在字符串中
+    "RUF002", # 中文全角标点出现在文档字符串中
+    "RUF003", # 中文全角标点出现在注释中
+]
+
+[lint.per-file-ignores]
+"tests/**" = ["S101", "PLR2004", "SIM117"]
+"app/api/schemas/**" = ["N815"]
+
+[lint.isort]
+known-first-party = ["app"]

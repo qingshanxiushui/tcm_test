@@ -1,0 +1,121 @@
+:root {
+  --tcm-bg: #f6f4ef;
+  --tcm-surface: #ffffff;
+  --tcm-border: #e2ded4;
+  --tcm-text: #2f2b26;
+  --tcm-muted: #7b7368;
+  --tcm-accent: #7a5c3e;
+  --tcm-accent-soft: #f0e7dc;
+  --tcm-ok: #2f7d4f;
+  --tcm-warn: #b07a12;
+  --tcm-err: #b3372c;
+  --tcm-mono: 'Cascadia Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--tcm-bg);
+  color: var(--tcm-text);
+  font-family: 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.tcm-page {
+  padding: 16px 20px 28px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.tcm-page__title {
+  margin: 0 0 4px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.tcm-page__hint {
+  margin: 0 0 16px;
+  color: var(--tcm-muted);
+  font-size: 13px;
+}
+
+.tcm-card {
+  background: var(--tcm-surface);
+  border: 1px solid var(--tcm-border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+
+.tcm-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.tcm-card__title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.tcm-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tcm-muted {
+  color: var(--tcm-muted);
+}
+
+.tcm-mono {
+  font-family: var(--tcm-mono);
+  font-size: 12.5px;
+}
+
+.tcm-json {
+  margin: 0;
+  padding: 10px 12px;
+  background: #fbfaf7;
+  border: 1px solid var(--tcm-border);
+  border-radius: 8px;
+  font-family: var(--tcm-mono);
+  font-size: 12.5px;
+  line-height: 1.55;
+  max-height: 420px;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.tcm-mark {
+  background: #ffe9a8;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+.tcm-tag-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tcm-empty {
+  padding: 28px 0;
+  text-align: center;
+  color: var(--tcm-muted);
+}
